@@ -1,0 +1,33 @@
+legacy_reference,method,path,fastapi_reference,status,known_delta
+app.py:34,GET,/api/v1/vendors,backend/app/operations.py,implemented,typed input; role checks; vendor create permits optional contact fields
+app.py:44,GET,/api/v1/vendors/{vendor_id},backend/app/operations.py,implemented,typed updates; constraint failures return 409
+app.py:57,POST,/api/v1/vendors,backend/app/operations.py,implemented,typed input; role checks; vendor create permits optional contact fields
+app.py:74,PUT,/api/v1/vendors/{vendor_id},backend/app/operations.py,implemented,typed updates; constraint failures return 409
+app.py:87,DELETE,/api/v1/vendors/{vendor_id},backend/app/operations.py,implemented,typed updates; constraint failures return 409
+app.py:101,GET,/api/v1/warehouses,backend/app/operations.py,implemented,capacity validated; role checks
+app.py:111,GET,/api/v1/warehouses/{warehouse_id},backend/app/operations.py,implemented,capacity constraint enforced on updates
+app.py:123,POST,/api/v1/warehouses,backend/app/operations.py,implemented,capacity validated; role checks
+app.py:140,PUT,/api/v1/warehouses/{warehouse_id},backend/app/operations.py,implemented,capacity constraint enforced on updates
+app.py:155,GET,/api/v1/products,backend/app/operations.py,implemented,typed input; role checks
+app.py:165,GET,/api/v1/products/{product_id},backend/app/operations.py,implemented,typed updates; constraint failures return 409
+app.py:177,POST,/api/v1/products,backend/app/operations.py,implemented,typed input; role checks
+app.py:194,PUT,/api/v1/products/{product_id},backend/app/operations.py,implemented,typed updates; constraint failures return 409
+app.py:207,POST,/api/v1/products/{product_id}/stock,backend/app/operations.py,implemented,audited stock ledger; optional reason defaults to manual adjustment; rejects insufficient stock
+app.py:228,GET,/api/v1/shipments,backend/app/operations.py,implemented,header items and stock commit atomically; header-only legacy payload accepted; outbound items deduct stock
+app.py:238,GET,/api/v1/shipments/{shipment_id},backend/app/operations.py,implemented,typed FastAPI route; reader role required
+app.py:251,POST,/api/v1/shipments,backend/app/operations.py,implemented,header items and stock commit atomically; header-only legacy payload accepted; outbound items deduct stock
+app.py:287,GET,/api/v1/orders,backend/app/operations.py,implemented,header and items commit atomically; header-only legacy payload accepted; item total derived when present
+app.py:297,GET,/api/v1/orders/{order_id},backend/app/operations.py,implemented,typed FastAPI route; reader role required
+app.py:310,POST,/api/v1/orders,backend/app/operations.py,implemented,header and items commit atomically; header-only legacy payload accepted; item total derived when present
+app.py:334,POST,/api/v1/forecast/generate,backend/app/forecast.py,implemented,monthly SQL and deterministic standard-library forecast
+app.py:363,POST,/api/v1/forecast/evaluate,backend/app/forecast.py,implemented,out-of-sample evaluation; zero-demand MAPE handling
+app.py:389,GET,/api/v1/analytics/dashboard,backend/app/analytics.py,implemented,typed FastAPI route; reader role required
+app.py:399,GET,/api/v1/analytics/low-stock,backend/app/analytics.py,implemented,typed FastAPI route; reader role required
+app.py:409,GET,/api/v1/analytics/vendor-performance,backend/app/analytics.py,implemented,typed FastAPI route; reader role required
+app.py:420,GET,/api/v1/analytics/warehouse-utilization,backend/app/analytics.py,implemented,typed FastAPI route; reader role required
+app.py:430,GET,/api/v1/analytics/demand-supply,backend/app/analytics.py,implemented,typed FastAPI route; reader role required
+app.py:441,GET,/api/v1/analytics/sales-trends,backend/app/analytics.py,implemented,typed FastAPI route; reader role required
+app.py:452,GET,/api/v1/analytics/top-products,backend/app/analytics.py,implemented,typed FastAPI route; reader role required
+app.py:464,GET,/api/v1/analytics/inventory-turnover,backend/app/analytics.py,implemented,typed FastAPI route; reader role required
+app.py:477,GET,/,React dev server,pending_cutover,Legacy Flask serves index; React replacement is not complete
+app.py:484,GET,/api/v1/health,backend/app/main.py,implemented,process liveness only; /api/v1/ready checks database
