@@ -1,0 +1,9 @@
+# Phase 05 operational browser review, 2026-12-02
+
+The [browser journey](../../../frontend/e2e/operations.spec.ts) runs against the actual FastAPI process and a newly created local PostgreSQL database migrated with Alembic. The [runner](../../../scripts/validation/phase05_browser.py) requires a loopback database URL, uses test-only reader and writer tokens, and drops the isolated database after the run. No fixture data ships in production source.
+
+The journey created and updated a supplier, warehouse, and product; adjusted stock; rejected an excessive stock subtraction; created an order and inbound shipment with line items; inspected their detail views; deleted an unreferenced supplier; exported a selected product; and checked search and pagination. Reload confirmed the product and resulting stock quantity persisted. A reader token could view records but received HTTP 403 on a write. [The coverage matrix](operational-ui-coverage.csv) maps each operational legacy method to its route and browser evidence.
+
+I inspected [desktop](products-desktop.png) and [mobile](products-mobile.png) captures from the real backend journey. The desktop screenshot shows the product table and detail view at 1280 px. The 390 px capture shows the collapsed navigation and horizontally scrollable table without page overflow. Both display only the isolated `Phase05` test fixture.
+
+The API has no update or delete endpoints for orders or shipments, nor a delete endpoint for products or warehouses. The UI exposes the supported operations and uses selected-row CSV export as its bulk action. The shared bearer-token API has no role introspection endpoint, so the UI displays a read-only message after the server returns 403. Individual user identity, role-aware controls before a write attempt, imported legacy data, and deployment cutover remain unresolved. G00–G04 approvals and human G05 review are still pending; this draft cannot receive formal G05 approval yet.

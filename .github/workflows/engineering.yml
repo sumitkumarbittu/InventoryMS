@@ -50,7 +50,7 @@ jobs:
         working-directory: frontend
       - name: Check backend style and types
         run: |
-          ruff check backend tests/gates/phase01 tests/gates/phase02 tests/gates/phase03 tests/gates/phase04
+          ruff check backend tests/gates/phase01 tests/gates/phase02 tests/gates/phase03 tests/gates/phase04 tests/gates/phase05 scripts/validation/phase05_browser.py
           mypy --strict backend
       - name: Test kit mechanics
         run: PYTHONDONTWRITEBYTECODE=1 PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 python -m unittest discover -s engineering/kit-tests -q
