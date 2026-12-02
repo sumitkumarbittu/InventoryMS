@@ -11,6 +11,9 @@ class CLI(unittest.TestCase):
     def setUp(self):
         self.tmp=tempfile.TemporaryDirectory(); self.addCleanup(self.tmp.cleanup); self.repo=Path(self.tmp.name)/'repo'
         shutil.copytree(ROOT,self.repo,ignore=shutil.ignore_patterns('__pycache__','.ims-dek','.git','.pytest_cache'))
+        # Gate mechanics use a synthetic repository; exclude the real baseline audit,
+        # whose historical tag and source commit intentionally do not exist here.
+        (self.repo/'tests/gates/phase00/test_baseline_audit.py').unlink(missing_ok=True)
         (self.repo/'.gitignore').write_text('.ims-dek/\n.pytest_cache/\n__pycache__/\n')
         self.run_cmd('git','init','-q'); self.run_cmd('git','config','user.name','Fixture'); self.run_cmd('git','config','user.email','fixture@example.invalid'); self.commit()
     def fixture(self,content):
