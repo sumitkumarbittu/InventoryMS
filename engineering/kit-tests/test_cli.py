@@ -10,10 +10,11 @@ class CLI(unittest.TestCase):
     def commit(self): self.run_cmd('git','add','.'); self.run_cmd('git','commit','-qm','synthetic test fixture')
     def setUp(self):
         self.tmp=tempfile.TemporaryDirectory(); self.addCleanup(self.tmp.cleanup); self.repo=Path(self.tmp.name)/'repo'
-        shutil.copytree(ROOT,self.repo,ignore=shutil.ignore_patterns('__pycache__','.ims-dek','.git','.pytest_cache'))
-        # Gate mechanics use a synthetic repository; exclude the real baseline audit,
-        # whose historical tag and source commit intentionally do not exist here.
-        (self.repo/'tests/gates/phase00/test_baseline_audit.py').unlink(missing_ok=True)
+        shutil.copytree(ROOT,self.repo,ignore=shutil.ignore_patterns('__pycache__','.ims-dek','.git','.pytest_cache','.venv','node_modules','dist','.mypy_cache','.ruff_cache','.env','*.env.local','.DS_Store'))
+        # Gate mechanics use synthetic fixtures, not the repository's historical
+        # audit or app tests. The fixture() method adds its own phase tests.
+        for real_test in (self.repo/'tests/gates').rglob('test_*.py'):
+            real_test.unlink()
         (self.repo/'.gitignore').write_text('.ims-dek/\n.pytest_cache/\n__pycache__/\n')
         self.run_cmd('git','init','-q'); self.run_cmd('git','config','user.name','Fixture'); self.run_cmd('git','config','user.email','fixture@example.invalid'); self.commit()
     def fixture(self,content):
