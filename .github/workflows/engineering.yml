@@ -14,6 +14,19 @@ jobs:
   gate:
     runs-on: ubuntu-latest
     timeout-minutes: 30
+    services:
+      postgres:
+        image: postgres:17
+        env:
+          POSTGRES_PASSWORD: ims_test_only
+          POSTGRES_DB: ims_test
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U postgres -d ims_test"
+          --health-interval 10s
+          --health-timeout 5s
+          --health-retries 5
     steps:
       - uses: actions/checkout@v5
         with:
@@ -34,7 +47,7 @@ jobs:
         run: npm --prefix frontend ci
       - name: Check backend style and types
         run: |
-          ruff check backend tests/gates/phase01
+          ruff check backend tests/gates/phase01 tests/gates/phase02
           mypy --strict backend
       - name: Test kit mechanics
         run: PYTHONDONTWRITEBYTECODE=1 PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 python -m unittest discover -s engineering/kit-tests -q
@@ -42,6 +55,7 @@ jobs:
         env:
           PYTHONDONTWRITEBYTECODE: '1'
           PYTEST_DISABLE_PLUGIN_AUTOLOAD: '1'
+          IMS_TEST_DATABASE_URL: postgresql+psycopg://postgres:ims_test_only@127.0.0.1:5432/ims_test
         run: |
           phase=$(python -c 'import json; print(json.load(open("engineering/phase-target.json"))["phase"])')
           python scripts/validation/gate.py ci --phase "$phase"

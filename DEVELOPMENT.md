@@ -40,7 +40,17 @@ npm --prefix frontend run typecheck
 npm --prefix frontend run build
 ```
 
-The GitHub workflow also runs the configured engineering gate. CI execution proves automated checks only; G00 and G01 still require independent reviews before phase advancement.
+The GitHub workflow also runs the configured engineering gate. CI execution proves automated checks only; G00, G01, and G02 still require independent reviews before phase advancement.
+
+## Phase 02 local database checks
+
+Use a disposable PostgreSQL 17 instance and a database role allowed to create and drop temporary databases. Set `IMS_TEST_DATABASE_URL` to its local connection URL, then run:
+
+```bash
+IMS_TEST_DATABASE_URL=postgresql+psycopg://postgres:local_password@127.0.0.1:5432/ims_test .venv/bin/python -m pytest tests/gates/phase02
+```
+
+The tests create and remove uniquely named `ims_gate_*` databases. For a manual migration, set `IMS_DATABASE_URL` to an explicitly selected database and run `.venv/bin/alembic upgrade head`. A populated schema cannot be downgraded. Remote migrations also require `IMS_ALLOW_REMOTE_MIGRATION=yes`, and should run only after an external backup and review. The source schema mixes PostgreSQL and MySQL syntax; inspect source rows and resolve constraint violations before a real import. Phase 02 does not connect to Supabase or import legacy data yet.
 
 ## Environment and secrets
 
