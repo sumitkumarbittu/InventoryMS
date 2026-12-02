@@ -1,0 +1,36 @@
+{
+  "phase": "13",
+  "title": "Deployment and academic finalization",
+  "prerequisite": "G12",
+  "required_ids": [
+    "DEP-01",
+    "DOC-01",
+    "RES-02"
+  ],
+  "commands": [
+    {
+      "id": "pytest-13",
+      "kind": "pytest",
+      "args": [
+        "tests/gates/phase13"
+      ],
+      "retained": true
+    }
+  ],
+  "artifacts": [
+    "engineering/evidence/phase-13/deployment-runbook.md",
+    "engineering/evidence/phase-13/production-smoke.md",
+    "engineering/evidence/phase-13/final-traceability.csv",
+    "engineering/evidence/phase-13/academic-changes.md"
+  ],
+  "review_required": true,
+  "criteria": [
+    "Real deployed URLs and smoke",
+    "secure connection, no paid service without approval",
+    "restart/recovery tested",
+    "jobs honest about interruption",
+    "final academic report reconciles stack change and experimental evidence",
+    "release tag."
+  ],
+  "notes": "No claim of deployed/complete without actual external verification."
+}

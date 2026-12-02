@@ -1,0 +1,42 @@
+{
+  "phase": "10",
+  "title": "Research and policy simulation",
+  "prerequisite": "G09",
+  "required_ids": [
+    "RES-01",
+    "RES-02",
+    "REP-01"
+  ],
+  "commands": [
+    {
+      "id": "pytest-10",
+      "kind": "pytest",
+      "args": [
+        "tests/gates/phase10"
+      ],
+      "retained": true
+    },
+    {
+      "id": "ui-10",
+      "kind": "junit-command",
+      "argv": [
+        "npm",
+        "--prefix",
+        "frontend",
+        "run",
+        "test:gate:10"
+      ],
+      "retained": true
+    }
+  ],
+  "artifacts": [
+    "engineering/evidence/phase-10/simulation-manifest.json",
+    "engineering/evidence/phase-10/policy-results.csv",
+    "engineering/evidence/phase-10/research-limitations.md"
+  ],
+  "review_required": true,
+  "criteria": [
+    "Deterministic replay, no live mutations, identical scenarios, causal forecast use, metric fixture checks, observed vs assumed data labelled, tables/charts reconcile, negative results retained."
+  ],
+  "notes": "Use common random seeds for stochastic scenarios and document lost sales/backorders policy."
+}

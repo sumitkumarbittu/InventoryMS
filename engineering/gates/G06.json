@@ -1,0 +1,35 @@
+{
+  "phase": "06",
+  "title": "Data engineering",
+  "prerequisite": "G05",
+  "required_ids": [
+    "DATA-01",
+    "DATA-02",
+    "DATA-03"
+  ],
+  "commands": [
+    {
+      "id": "pytest-06",
+      "kind": "pytest",
+      "args": [
+        "tests/gates/phase06"
+      ],
+      "retained": true
+    }
+  ],
+  "artifacts": [
+    "engineering/evidence/phase-06/dataset-manifest.json",
+    "engineering/evidence/phase-06/data-validation.md",
+    "engineering/evidence/phase-06/feature-spec.md"
+  ],
+  "review_required": true,
+  "criteria": [
+    "Valid/invalid/duplicate import fixtures",
+    "deterministic data hash",
+    "future-data mutation test",
+    "no future-dependent features",
+    "chronological partitions",
+    "documented dataset scale and Supabase budget."
+  ],
+  "notes": "Never use full research dataset in cloud DB by default."
+}

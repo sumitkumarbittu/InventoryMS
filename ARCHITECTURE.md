@@ -1,0 +1,7 @@
+# InventoryMS 2.0 architecture
+
+Confirmed choices: React frontend, FastAPI backend, Supabase PostgreSQL Free, preserve all inventory and research functionality. One canonical repository (InventoryMS); IMSWeb is a reference until Phase 00 verifies both. The synopsis originally specifies Flask; document the stack change in the final report.
+
+Proposed dependencies subject to Phase 01 verification: TypeScript strict, Vite, React Router, TanStack Query/Table, Tailwind/custom tokens, Radix primitives, ECharts, SQLAlchemy 2, Psycopg 3, Alembic, Pydantic, pytest, Vitest, Playwright, Pandas/NumPy, scikit-learn, statsmodels, XGBoost if justified. Lock versions, do not blindly install latest. Keep Python worker/data/artifact storage outside Supabase. React uses typed FastAPI contracts; no direct operational writes to Supabase from browser. Model execution in a separate bounded process with durable status; no long training within API request. No mandatory paid services or LLM. Local Postgres for test isolation. Use transactional operations and server authorization.
+
+Target directories: backend/app/{api,core,auth,database,models,schemas,repositories,services,ai,jobs}, backend/migrations, frontend/src/{app,api,components,design-system,features}, ml/{preprocessing,features,models,training,evaluation,registry}, research/{experiments,simulation,results}, tests/gates/phaseNN, data/manifests, engineering, scripts. Avoid premature empty modules; add as needed. Preserve baseline tag and source history. No microservices or automatic procurement.

@@ -1,0 +1,584 @@
+[
+  {
+    "id": "OPS-01",
+    "requirement": "Product catalog CRUD and detail",
+    "phases": [
+      "00",
+      "03",
+      "05"
+    ],
+    "status": "AUDITED_PARTIAL",
+    "implementation_refs": [
+      "app.py:155-206",
+      "models.py:148-185",
+      "database_schema.sql:40-55",
+      "templates/index.html:185-212"
+    ],
+    "api_routes": [],
+    "ui_routes": [],
+    "test_ids": [
+      "tests/gates/phase00/test_baseline_audit.py"
+    ],
+    "evidence_refs": [
+      "engineering/evidence/phase-00/baseline-audit.md",
+      "engineering/evidence/phase-00/parity-inventory.csv",
+      "engineering/evidence/phase-00/baseline-startup.md"
+    ]
+  },
+  {
+    "id": "OPS-02",
+    "requirement": "Warehouse CRUD, capacity and utilization",
+    "phases": [
+      "00",
+      "03",
+      "05"
+    ],
+    "status": "AUDITED_PARTIAL",
+    "implementation_refs": [
+      "app.py:101-154",
+      "models.py:112-146",
+      "database_schema.sql:26-39",
+      "templates/index.html:169-184"
+    ],
+    "api_routes": [],
+    "ui_routes": [],
+    "test_ids": [
+      "tests/gates/phase00/test_baseline_audit.py"
+    ],
+    "evidence_refs": [
+      "engineering/evidence/phase-00/baseline-audit.md",
+      "engineering/evidence/phase-00/parity-inventory.csv",
+      "engineering/evidence/phase-00/baseline-startup.md"
+    ]
+  },
+  {
+    "id": "OPS-03",
+    "requirement": "Supplier CRUD and performance",
+    "phases": [
+      "00",
+      "03",
+      "05"
+    ],
+    "status": "AUDITED_PARTIAL",
+    "implementation_refs": [
+      "app.py:34-100",
+      "models.py:66-110",
+      "database_schema.sql:11-25",
+      "templates/index.html:137-168"
+    ],
+    "api_routes": [],
+    "ui_routes": [],
+    "test_ids": [
+      "tests/gates/phase00/test_baseline_audit.py"
+    ],
+    "evidence_refs": [
+      "engineering/evidence/phase-00/baseline-audit.md",
+      "engineering/evidence/phase-00/parity-inventory.csv",
+      "engineering/evidence/phase-00/baseline-startup.md"
+    ]
+  },
+  {
+    "id": "OPS-04",
+    "requirement": "Stock by warehouse, movement, adjustments and integrity",
+    "phases": [
+      "00",
+      "02",
+      "03",
+      "05"
+    ],
+    "status": "AUDITED_PARTIAL",
+    "implementation_refs": [
+      "app.py:207-227",
+      "models.py:187-210",
+      "database_schema.sql:58-71"
+    ],
+    "api_routes": [],
+    "ui_routes": [],
+    "test_ids": [
+      "tests/gates/phase00/test_baseline_audit.py"
+    ],
+    "evidence_refs": [
+      "engineering/evidence/phase-00/baseline-audit.md",
+      "engineering/evidence/phase-00/parity-inventory.csv",
+      "engineering/evidence/phase-00/baseline-startup.md"
+    ]
+  },
+  {
+    "id": "OPS-05",
+    "requirement": "Purchase/sales orders and order items",
+    "phases": [
+      "00",
+      "03",
+      "05"
+    ],
+    "status": "AUDITED_PARTIAL",
+    "implementation_refs": [
+      "app.py:287-332",
+      "models.py:274-329",
+      "database_schema.sql:105-133",
+      "templates/index.html:244-272"
+    ],
+    "api_routes": [],
+    "ui_routes": [],
+    "test_ids": [
+      "tests/gates/phase00/test_baseline_audit.py"
+    ],
+    "evidence_refs": [
+      "engineering/evidence/phase-00/baseline-audit.md",
+      "engineering/evidence/phase-00/parity-inventory.csv",
+      "engineering/evidence/phase-00/baseline-startup.md"
+    ]
+  },
+  {
+    "id": "OPS-06",
+    "requirement": "Shipments, shipment items and operational analytics",
+    "phases": [
+      "00",
+      "03",
+      "05"
+    ],
+    "status": "AUDITED_PARTIAL",
+    "implementation_refs": [
+      "app.py:228-285",
+      "models.py:212-271",
+      "database_schema.sql:72-104",
+      "templates/index.html:214-242"
+    ],
+    "api_routes": [],
+    "ui_routes": [],
+    "test_ids": [
+      "tests/gates/phase00/test_baseline_audit.py"
+    ],
+    "evidence_refs": [
+      "engineering/evidence/phase-00/baseline-audit.md",
+      "engineering/evidence/phase-00/parity-inventory.csv",
+      "engineering/evidence/phase-00/baseline-startup.md"
+    ]
+  },
+  {
+    "id": "ENG-01",
+    "requirement": "Baseline preservation and reproducible engineering foundation",
+    "phases": [
+      "00",
+      "01"
+    ],
+    "status": "AUDITED_PARTIAL",
+    "implementation_refs": [
+      "engineering/evidence/phase-00/baseline-audit.md",
+      "engineering/evidence/phase-00/baseline-startup.md"
+    ],
+    "api_routes": [],
+    "ui_routes": [],
+    "test_ids": [
+      "tests/gates/phase00/test_baseline_audit.py"
+    ],
+    "evidence_refs": [
+      "engineering/evidence/phase-00/baseline-audit.md",
+      "engineering/evidence/phase-00/parity-inventory.csv",
+      "engineering/evidence/phase-00/baseline-startup.md"
+    ]
+  },
+  {
+    "id": "ENG-02",
+    "requirement": "CI, testing, logging and quality checks",
+    "phases": [
+      "01",
+      "12"
+    ],
+    "status": "NOT_STARTED",
+    "implementation_refs": [],
+    "api_routes": [],
+    "ui_routes": [],
+    "test_ids": [],
+    "evidence_refs": []
+  },
+  {
+    "id": "SEC-01",
+    "requirement": "Secret handling, database security and configuration",
+    "phases": [
+      "01",
+      "02",
+      "12"
+    ],
+    "status": "NOT_STARTED",
+    "implementation_refs": [],
+    "api_routes": [],
+    "ui_routes": [],
+    "test_ids": [],
+    "evidence_refs": []
+  },
+  {
+    "id": "SEC-02",
+    "requirement": "Authentication, server authorization and audit",
+    "phases": [
+      "03",
+      "04",
+      "11",
+      "12"
+    ],
+    "status": "NOT_STARTED",
+    "implementation_refs": [],
+    "api_routes": [],
+    "ui_routes": [],
+    "test_ids": [],
+    "evidence_refs": []
+  },
+  {
+    "id": "DB-01",
+    "requirement": "Native PostgreSQL and versioned migrations",
+    "phases": [
+      "02"
+    ],
+    "status": "NOT_STARTED",
+    "implementation_refs": [],
+    "api_routes": [],
+    "ui_routes": [],
+    "test_ids": [],
+    "evidence_refs": []
+  },
+  {
+    "id": "DB-02",
+    "requirement": "Supabase free-tier budgets, backup and restoration",
+    "phases": [
+      "02",
+      "12"
+    ],
+    "status": "NOT_STARTED",
+    "implementation_refs": [],
+    "api_routes": [],
+    "ui_routes": [],
+    "test_ids": [],
+    "evidence_refs": []
+  },
+  {
+    "id": "API-01",
+    "requirement": "Versioned FastAPI REST and generated client",
+    "phases": [
+      "03",
+      "04"
+    ],
+    "status": "NOT_STARTED",
+    "implementation_refs": [],
+    "api_routes": [],
+    "ui_routes": [],
+    "test_ids": [],
+    "evidence_refs": []
+  },
+  {
+    "id": "UI-01",
+    "requirement": "React design system, accessibility, responsive themes",
+    "phases": [
+      "04",
+      "05",
+      "12"
+    ],
+    "status": "NOT_STARTED",
+    "implementation_refs": [],
+    "api_routes": [],
+    "ui_routes": [],
+    "test_ids": [],
+    "evidence_refs": []
+  },
+  {
+    "id": "UI-02",
+    "requirement": "Complete dynamic UI with real workflows",
+    "phases": [
+      "04",
+      "05",
+      "09",
+      "12"
+    ],
+    "status": "NOT_STARTED",
+    "implementation_refs": [],
+    "api_routes": [],
+    "ui_routes": [],
+    "test_ids": [],
+    "evidence_refs": []
+  },
+  {
+    "id": "DATA-01",
+    "requirement": "Validated idempotent CSV/Excel import and export",
+    "phases": [
+      "06"
+    ],
+    "status": "NOT_STARTED",
+    "implementation_refs": [],
+    "api_routes": [],
+    "ui_routes": [],
+    "test_ids": [],
+    "evidence_refs": []
+  },
+  {
+    "id": "DATA-02",
+    "requirement": "Dataset provenance, preprocessing and EDA",
+    "phases": [
+      "06"
+    ],
+    "status": "NOT_STARTED",
+    "implementation_refs": [],
+    "api_routes": [],
+    "ui_routes": [],
+    "test_ids": [],
+    "evidence_refs": []
+  },
+  {
+    "id": "DATA-03",
+    "requirement": "Leakage-safe features and chronological splits",
+    "phases": [
+      "06"
+    ],
+    "status": "NOT_STARTED",
+    "implementation_refs": [],
+    "api_routes": [],
+    "ui_routes": [],
+    "test_ids": [],
+    "evidence_refs": []
+  },
+  {
+    "id": "ML-01",
+    "requirement": "Statistical and ML forecasting, daily/weekly/monthly supported horizons",
+    "phases": [
+      "07",
+      "09"
+    ],
+    "status": "NOT_STARTED",
+    "implementation_refs": [],
+    "api_routes": [],
+    "ui_routes": [],
+    "test_ids": [],
+    "evidence_refs": []
+  },
+  {
+    "id": "ML-02",
+    "requirement": "Fair model comparison, backtesting and selection",
+    "phases": [
+      "07",
+      "09"
+    ],
+    "status": "NOT_STARTED",
+    "implementation_refs": [],
+    "api_routes": [],
+    "ui_routes": [],
+    "test_ids": [],
+    "evidence_refs": []
+  },
+  {
+    "id": "ML-03",
+    "requirement": "Forecast persistence, monitoring, model metadata",
+    "phases": [
+      "07",
+      "09"
+    ],
+    "status": "NOT_STARTED",
+    "implementation_refs": [],
+    "api_routes": [],
+    "ui_routes": [],
+    "test_ids": [],
+    "evidence_refs": []
+  },
+  {
+    "id": "ML-04",
+    "requirement": "Uncertainty estimates and honest fallback",
+    "phases": [
+      "07",
+      "09"
+    ],
+    "status": "NOT_STARTED",
+    "implementation_refs": [],
+    "api_routes": [],
+    "ui_routes": [],
+    "test_ids": [],
+    "evidence_refs": []
+  },
+  {
+    "id": "INT-01",
+    "requirement": "Stockout risk and inventory projection",
+    "phases": [
+      "08",
+      "09"
+    ],
+    "status": "NOT_STARTED",
+    "implementation_refs": [],
+    "api_routes": [],
+    "ui_routes": [],
+    "test_ids": [],
+    "evidence_refs": []
+  },
+  {
+    "id": "INT-02",
+    "requirement": "Dynamic reorder point, quantity and timing",
+    "phases": [
+      "08",
+      "09"
+    ],
+    "status": "NOT_STARTED",
+    "implementation_refs": [],
+    "api_routes": [],
+    "ui_routes": [],
+    "test_ids": [],
+    "evidence_refs": []
+  },
+  {
+    "id": "INT-03",
+    "requirement": "Safety stock and inventory position",
+    "phases": [
+      "08",
+      "09"
+    ],
+    "status": "NOT_STARTED",
+    "implementation_refs": [],
+    "api_routes": [],
+    "ui_routes": [],
+    "test_ids": [],
+    "evidence_refs": []
+  },
+  {
+    "id": "INT-04",
+    "requirement": "Supplier lead time and reliability",
+    "phases": [
+      "08",
+      "09"
+    ],
+    "status": "NOT_STARTED",
+    "implementation_refs": [],
+    "api_routes": [],
+    "ui_routes": [],
+    "test_ids": [],
+    "evidence_refs": []
+  },
+  {
+    "id": "INT-05",
+    "requirement": "ABC and demand-pattern grouping",
+    "phases": [
+      "08",
+      "09"
+    ],
+    "status": "NOT_STARTED",
+    "implementation_refs": [],
+    "api_routes": [],
+    "ui_routes": [],
+    "test_ids": [],
+    "evidence_refs": []
+  },
+  {
+    "id": "INT-06",
+    "requirement": "Reason factors and actionable recommendations",
+    "phases": [
+      "08",
+      "09"
+    ],
+    "status": "NOT_STARTED",
+    "implementation_refs": [],
+    "api_routes": [],
+    "ui_routes": [],
+    "test_ids": [],
+    "evidence_refs": []
+  },
+  {
+    "id": "INT-07",
+    "requirement": "Predictive alerts and lifecycle",
+    "phases": [
+      "08",
+      "09"
+    ],
+    "status": "NOT_STARTED",
+    "implementation_refs": [],
+    "api_routes": [],
+    "ui_routes": [],
+    "test_ids": [],
+    "evidence_refs": []
+  },
+  {
+    "id": "RES-01",
+    "requirement": "Fixed vs forecast-assisted historical simulation",
+    "phases": [
+      "10"
+    ],
+    "status": "NOT_STARTED",
+    "implementation_refs": [],
+    "api_routes": [],
+    "ui_routes": [],
+    "test_ids": [],
+    "evidence_refs": []
+  },
+  {
+    "id": "RES-02",
+    "requirement": "Reproducible research and results",
+    "phases": [
+      "10",
+      "13"
+    ],
+    "status": "NOT_STARTED",
+    "implementation_refs": [],
+    "api_routes": [],
+    "ui_routes": [],
+    "test_ids": [],
+    "evidence_refs": []
+  },
+  {
+    "id": "REP-01",
+    "requirement": "Operational, predictive and research reports",
+    "phases": [
+      "09",
+      "10"
+    ],
+    "status": "NOT_STARTED",
+    "implementation_refs": [],
+    "api_routes": [],
+    "ui_routes": [],
+    "test_ids": [],
+    "evidence_refs": []
+  },
+  {
+    "id": "AI-01",
+    "requirement": "Provider-independent contextual AI action slots",
+    "phases": [
+      "11"
+    ],
+    "status": "NOT_STARTED",
+    "implementation_refs": [],
+    "api_routes": [],
+    "ui_routes": [],
+    "test_ids": [],
+    "evidence_refs": []
+  },
+  {
+    "id": "AI-02",
+    "requirement": "AI validation, permissions and approvals",
+    "phases": [
+      "11"
+    ],
+    "status": "NOT_STARTED",
+    "implementation_refs": [],
+    "api_routes": [],
+    "ui_routes": [],
+    "test_ids": [],
+    "evidence_refs": []
+  },
+  {
+    "id": "DEP-01",
+    "requirement": "Secure deployment and smoke tests",
+    "phases": [
+      "13"
+    ],
+    "status": "NOT_STARTED",
+    "implementation_refs": [],
+    "api_routes": [],
+    "ui_routes": [],
+    "test_ids": [],
+    "evidence_refs": []
+  },
+  {
+    "id": "DOC-01",
+    "requirement": "Final documentation and academic alignment",
+    "phases": [
+      "13"
+    ],
+    "status": "NOT_STARTED",
+    "implementation_refs": [],
+    "api_routes": [],
+    "ui_routes": [],
+    "test_ids": [],
+    "evidence_refs": []
+  }
+]

@@ -1,0 +1,40 @@
+{
+  "phase": "03",
+  "title": "FastAPI migration and operational parity",
+  "prerequisite": "G02",
+  "required_ids": [
+    "OPS-01",
+    "OPS-02",
+    "OPS-03",
+    "OPS-04",
+    "OPS-05",
+    "OPS-06",
+    "SEC-02",
+    "API-01"
+  ],
+  "commands": [
+    {
+      "id": "pytest-03",
+      "kind": "pytest",
+      "args": [
+        "tests/gates/phase03"
+      ],
+      "retained": true
+    }
+  ],
+  "artifacts": [
+    "engineering/evidence/phase-03/api-parity.csv",
+    "engineering/evidence/phase-03/openapi.json",
+    "engineering/evidence/phase-03/api-security.md"
+  ],
+  "review_required": true,
+  "criteria": [
+    "Legacy parity matrix resolved",
+    "negative authorization tests",
+    "atomic stock/order changes",
+    "health distinguishes database failure",
+    "no active Flask runtime after cutover",
+    "generated client contract stable."
+  ],
+  "notes": "Maintain legacy regression fixtures and enforce server-side permissions."
+}
