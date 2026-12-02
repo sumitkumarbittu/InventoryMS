@@ -12,7 +12,7 @@ Observed 2026-12-02 (Asia/Kolkata) on branch `codex/ims-dek-phase01`. InventoryM
 
 Environment: bundled Python 3.12.14, Node.js 24.22.1, npm 11.19.1. Command `npm --prefix frontend ci` exited 0 with 0 reported vulnerabilities. `npm --prefix frontend run lint`, `typecheck`, and `build` each exited 0; Vite 8.4.0 built 17 modules. `.venv/bin/ruff check backend tests/gates/phase01` and `.venv/bin/mypy --strict backend` exited 0. `.venv/bin/python -m pytest tests/gates/phase00 tests/gates/phase01 -q` passed 7 tests; FastAPI TestClient emitted one upstream deprecation warning about httpx. `PYTHONDONTWRITEBYTECODE=1 PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 .venv/bin/python -m unittest discover -s engineering/kit-tests -q` passed 11 tests.
 
-The FastAPI `/api/v1/health` test asserts `database: not_checked`, so its success does not assert database readiness. The frontend builds successfully; an end-to-end browser and live database smoke remain for later phases. A fresh checkout CI run is pending in `ci-verification.md`.
+The FastAPI `/api/v1/health` test asserts `database: not_checked`, so its success does not assert database readiness. A loopback HTTP smoke returned the same JSON from `127.0.0.1:8000/api/v1/health` and through the Vite proxy at `127.0.0.1:5173/api/v1/health`; both commands exited 0. A headless Chrome browser at 1024 × 768 displayed `API available. Database connection has not been checked.` with zero page errors. The inspected screenshot is `engineering/evidence/phase-01/frontend-smoke.png`. No live database was contacted. A fresh checkout CI run passed, as recorded in `ci-verification.md`.
 
 ## Secret handling
 
