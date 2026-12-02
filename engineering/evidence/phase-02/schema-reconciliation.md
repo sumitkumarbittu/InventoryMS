@@ -12,6 +12,8 @@ On a disposable PostgreSQL 17 database, `alembic upgrade head` created 11 base t
 
 The synthetic restore source and target both reported: vendors 1, warehouses 1, products 1, stock_levels 1, stock_movements 0, and Alembic version `0001_native_inventory`. Other baseline tables were empty in the source. The restored target has 11 base tables and 2 views. The read-only [`row_counts`](../../../backend/db/reconcile.py) function enumerates all ten baseline tables and [`count_differences`](../../../backend/db/reconcile.py) identifies any mismatch.
 
+The newly created InventoryMS Supabase sandbox was empty before migration. After upgrading it to `0002_private_schema_indexes`, read-only checks returned 11 base tables, 2 views, and zero rows for every baseline table. This confirms that the cloud schema matches the expected object counts and has no demo data. It is not a source-to-target reconciliation because no real source export was supplied.
+
 ## Remaining verification
 
 No real legacy database or approved source export was available. Real source-to-target row counts, primary-key coverage, type conversion, referential integrity, and application-level reconciliation remain unverified. Do not describe this local synthetic reconciliation as a production migration.

@@ -50,7 +50,7 @@ Use a disposable PostgreSQL 17 instance and a database role allowed to create an
 IMS_TEST_DATABASE_URL=postgresql+psycopg://postgres:local_password@127.0.0.1:5432/ims_test .venv/bin/python -m pytest tests/gates/phase02
 ```
 
-The tests create and remove uniquely named `ims_gate_*` databases. For a manual migration, set `IMS_DATABASE_URL` to an explicitly selected database and run `.venv/bin/alembic upgrade head`. A populated schema cannot be downgraded. Remote migrations also require `IMS_ALLOW_REMOTE_MIGRATION=yes`, and should run only after an external backup and review. The source schema mixes PostgreSQL and MySQL syntax; inspect source rows and resolve constraint violations before a real import. Phase 02 does not connect to Supabase or import legacy data yet.
+The tests create and remove uniquely named `ims_gate_*` databases. For a manual migration, set `IMS_DATABASE_URL` to an explicitly selected database and run `.venv/bin/alembic upgrade head`. A populated schema cannot be downgraded. Remote migrations also require `IMS_ALLOW_REMOTE_MIGRATION=yes`, and should run only after an external backup and review. The source schema mixes PostgreSQL and MySQL syntax; inspect source rows and resolve constraint violations before a real import. The InventoryMS Supabase sandbox has the empty Phase 02 schema, but no legacy data has been imported. Its connection secret stays in ignored `backend/sandbox.env` with mode 0600.
 
 ## Environment and secrets
 
