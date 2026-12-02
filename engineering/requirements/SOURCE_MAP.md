@@ -1,6 +1,6 @@
 # Requirements provenance
 
-Source: supplied 26-page synopsis, “AI-Powered Inventory Forecasting and Dynamic Reordering System” (September 2026), project MP2026CSE308. Keep the original PDF separately and provide it to the Phase 00 agent. No personal identifiers or PDF copy are bundled.
+Source: 26-page synopsis, “AI-Powered Inventory Forecasting and Dynamic Reordering System” (September 2026), project MP2026CSE308. Verified against the local PDF on 2026-12-02: SHA-256 `f8847b03b1abc0e126889a588cb74c5ad92a27cca86aa5f08436778979be9515`. Keep the original PDF separately. No personal identifiers or PDF copy are bundled.
 
 - Pages 6–8, 20: preserve existing products, vendors, warehouses, orders, shipments, historical sales, analytics and statistical baselines.
 - Pages 11–12: data layer consistency, validated imports, forecasting, risk alerts, supplier reliability, ABC, reporting and policy comparison.

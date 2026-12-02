@@ -6,6 +6,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[3]
 BASELINE = "ddc7a391dd85e1dcc1a7ddcd348715576bbff75c"
+IMSWEB_BASELINE = "d7d3d072d36f67f3814e0fb726493ff36d83158f"
 
 
 def git(*args):
@@ -21,7 +22,8 @@ def test_preserved_baseline_is_the_recorded_source():
     assert git("merge-base", "ims-legacy-baseline", "HEAD") == BASELINE
     audit = (ROOT / "engineering/evidence/phase-00/baseline-audit.md").read_text()
     assert BASELINE in audit
-    assert "IMSWeb" in audit and "unverified" in audit.lower()
+    assert IMSWEB_BASELINE in audit
+    assert "only" in audit and "development and upgrades" in audit
 
 
 def test_inventory_covers_real_legacy_routes_schema_and_ui():
@@ -43,6 +45,8 @@ def test_inventory_covers_real_legacy_routes_schema_and_ui():
     for row in rows:
         assert row["observed_status"] != "complete"
         assert row["gap"]
+        assert row["imsweb_source"].startswith(f"IMSWeb@{IMSWEB_BASELINE}:")
+        assert row["comparison"]
     for req, (route, table, section) in expected.items():
         row = next(row for row in rows if row["requirement_id"] == req)
         assert route in app and "app.py:" in row["backend_reference"]
@@ -66,5 +70,6 @@ def test_audit_records_reproducible_startup_and_unresolved_risks():
     assert "No database was created" in startup and "real DSN" in startup
     for issue in ("Tracked environment file", "Non-atomic writes", "License and attribution"):
         assert issue in audit
-    assert "No local IMSWeb checkout" in audit
+    assert "read-only imsweb comparison" in audit.lower()
+    assert "31 `/api/v1` route declarations" in audit
     assert "No database contents or backup were inspected" in audit

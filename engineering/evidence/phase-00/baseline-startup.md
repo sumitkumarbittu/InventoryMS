@@ -14,3 +14,8 @@ Observed 2026-12-02 (Asia/Kolkata) in the Phase 00 branch. No database was creat
 - `README.md:9-20,74-114` requires MySQL and lists a MySQL import, while `database_schema.sql:1-9` labels itself PostgreSQL and `database.py:1-27` uses psycopg2. The README's startup instructions cannot be trusted as written.
 - `start.sh:58-68` changes into `frontend/`, which does not exist in the tracked tree. The script also runs dependency installation and may copy an environment file, so it was inspected rather than executed. Its failure is deterministic from the missing directory.
 - The API and UI require a real database and browser for end-to-end verification. Neither was exercised during Phase 00. Phase 01 should establish safe configuration and test infrastructure; Phases 02-05 should validate data and operational workflows.
+
+## Read-only IMSWeb import attempt
+
+- In a temporary checkout at commit `d7d3d072d36f67f3814e0fb726493ff36d83158f`, ran `DB_HOST=127.0.0.1 DB_PORT=1 DB_USER=audit DB_PASSWORD=invalid DB_NAME=inventory_management DEBUG=False PYTHONDONTWRITEBYTECODE=1 python3 -c 'import app; print("IMSWeb Flask import completed")'`.
+- Exit code: 1. Import stopped at `database.py:1` with `ModuleNotFoundError: No module named 'pymysql'`. No database connection was attempted. The checkout contains a tracked `venv/`, but it was not executed. This environment result does not prove the repository cannot start when its declared dependencies are installed.
