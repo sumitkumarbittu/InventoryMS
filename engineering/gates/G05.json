@@ -1,0 +1,51 @@
+{
+  "phase": "05",
+  "title": "Operational frontend",
+  "prerequisite": "G04",
+  "required_ids": [
+    "OPS-01",
+    "OPS-02",
+    "OPS-03",
+    "OPS-04",
+    "OPS-05",
+    "OPS-06",
+    "UI-01",
+    "UI-02"
+  ],
+  "commands": [
+    {
+      "id": "pytest-05",
+      "kind": "pytest",
+      "args": [
+        "tests/gates/phase05"
+      ],
+      "retained": true
+    },
+    {
+      "id": "ui-05",
+      "kind": "junit-command",
+      "argv": [
+        "npm",
+        "--prefix",
+        "frontend",
+        "run",
+        "test:gate:05"
+      ],
+      "retained": true
+    }
+  ],
+  "artifacts": [
+    "engineering/evidence/phase-05/operational-ui-coverage.csv",
+    "engineering/evidence/phase-05/browser-review.md"
+  ],
+  "review_required": true,
+  "criteria": [
+    "Each legacy feature has route/API/test mapping",
+    "CRUD persists across reload",
+    "failure/empty/access-denied states",
+    "every active control functional",
+    "role checks",
+    "browser journeys pass."
+  ],
+  "notes": "Require actual backend + disposable DB for release-critical E2E."
+}

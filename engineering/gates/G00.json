@@ -1,0 +1,38 @@
+{
+  "phase": "00",
+  "title": "Repository audit and initialization",
+  "prerequisite": null,
+  "required_ids": [
+    "OPS-01",
+    "OPS-02",
+    "OPS-03",
+    "OPS-04",
+    "OPS-05",
+    "OPS-06",
+    "ENG-01"
+  ],
+  "commands": [
+    {
+      "id": "pytest-00",
+      "kind": "pytest",
+      "args": [
+        "tests/gates/phase00"
+      ],
+      "retained": false
+    }
+  ],
+  "artifacts": [
+    "engineering/evidence/phase-00/baseline-audit.md",
+    "engineering/evidence/phase-00/parity-inventory.csv",
+    "engineering/evidence/phase-00/baseline-startup.md"
+  ],
+  "review_required": true,
+  "criteria": [
+    "Baseline commit IDs and source references",
+    "parity inventory including stock, orders and shipments",
+    "documented startup attempt and defects",
+    "verify backup/tag and license/academic attribution",
+    "no destructive changes."
+  ],
+  "notes": "Historical audit checks only; do not require defective Flask runtime to pass after migration."
+}

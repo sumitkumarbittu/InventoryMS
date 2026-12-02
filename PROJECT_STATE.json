@@ -1,0 +1,7 @@
+{
+  "schema_version": 1,
+  "initial_phase": "00",
+  "initial_status": "NOT_STARTED",
+  "authoritative_runtime_state": ".ims-dek/approvals and reports (derived by CLI)",
+  "note": "Bootstrap declaration only; do not edit to manufacture progress."
+}

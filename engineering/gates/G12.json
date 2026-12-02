@@ -1,0 +1,51 @@
+{
+  "phase": "12",
+  "title": "System-wide verification",
+  "prerequisite": "G11",
+  "required_ids": [
+    "ENG-02",
+    "SEC-01",
+    "SEC-02",
+    "UI-01",
+    "UI-02",
+    "DB-02"
+  ],
+  "commands": [
+    {
+      "id": "pytest-12",
+      "kind": "pytest",
+      "args": [
+        "tests/gates/phase12"
+      ],
+      "retained": true
+    },
+    {
+      "id": "ui-12",
+      "kind": "junit-command",
+      "argv": [
+        "npm",
+        "--prefix",
+        "frontend",
+        "run",
+        "test:gate:12"
+      ],
+      "retained": true
+    }
+  ],
+  "artifacts": [
+    "engineering/evidence/phase-12/release-test-report.md",
+    "engineering/evidence/phase-12/defect-register.md",
+    "engineering/evidence/phase-12/performance-budget.md"
+  ],
+  "review_required": true,
+  "criteria": [
+    "All retained gates rerun",
+    "no release-blocking defects",
+    "budget measurements",
+    "authorization and recovery proven",
+    "visual approval",
+    "every requirement traceable",
+    "performance targets recorded and met."
+  ],
+  "notes": "Performance targets approved before measurements, not adjusted to fit results."
+}

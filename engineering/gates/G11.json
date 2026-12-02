@@ -1,0 +1,48 @@
+{
+  "phase": "11",
+  "title": "AI extensibility framework",
+  "prerequisite": "G10",
+  "required_ids": [
+    "AI-01",
+    "AI-02",
+    "SEC-02"
+  ],
+  "commands": [
+    {
+      "id": "pytest-11",
+      "kind": "pytest",
+      "args": [
+        "tests/gates/phase11"
+      ],
+      "retained": true
+    },
+    {
+      "id": "ui-11",
+      "kind": "junit-command",
+      "argv": [
+        "npm",
+        "--prefix",
+        "frontend",
+        "run",
+        "test:gate:11"
+      ],
+      "retained": true
+    }
+  ],
+  "artifacts": [
+    "engineering/evidence/phase-11/ai-action-contracts.md",
+    "engineering/evidence/phase-11/ai-threat-model.md"
+  ],
+  "review_required": true,
+  "criteria": [
+    "Disabled provider app fully works",
+    "unauthorized actions denied",
+    "no arbitrary SQL",
+    "read tools cannot mutate",
+    "write approval bound to exact payload and expires",
+    "replay prevented",
+    "provider failures handled",
+    "no data leakage."
+  ],
+  "notes": "No autonomous purchase, no placeholder live AI output."
+}

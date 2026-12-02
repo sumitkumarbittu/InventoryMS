@@ -1,0 +1,68 @@
+{
+  "phase": "01",
+  "title": "Engineering foundation",
+  "prerequisite": "G00",
+  "required_ids": [
+    "ENG-01",
+    "ENG-02",
+    "SEC-01"
+  ],
+  "commands": [
+    {
+      "id": "pytest-01",
+      "kind": "pytest",
+      "args": [
+        "tests/gates/phase01"
+      ],
+      "retained": true
+    },
+    {
+      "id": "frontend-lint",
+      "kind": "command",
+      "argv": [
+        "npm",
+        "--prefix",
+        "frontend",
+        "run",
+        "lint"
+      ],
+      "retained": true
+    },
+    {
+      "id": "frontend-typecheck",
+      "kind": "command",
+      "argv": [
+        "npm",
+        "--prefix",
+        "frontend",
+        "run",
+        "typecheck"
+      ],
+      "retained": true
+    },
+    {
+      "id": "frontend-build",
+      "kind": "command",
+      "argv": [
+        "npm",
+        "--prefix",
+        "frontend",
+        "run",
+        "build"
+      ],
+      "retained": true
+    }
+  ],
+  "artifacts": [
+    "engineering/evidence/phase-01/setup.md",
+    "engineering/evidence/phase-01/ci-verification.md",
+    "engineering/evidence/phase-01/architecture-decisions.md"
+  ],
+  "review_required": true,
+  "criteria": [
+    "Fresh checkout installation, both builds/smokes, strict TypeScript, backend checks, CI fails on intentionally failing fixture in isolated branch",
+    "no tracked secrets",
+    "preserve baseline."
+  ],
+  "notes": "Define durable root tests/gates/phase01 and frontend scripts lint, typecheck, build."
+}

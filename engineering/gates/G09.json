@@ -1,0 +1,51 @@
+{
+  "phase": "09",
+  "title": "Predictive frontend integration",
+  "prerequisite": "G08",
+  "required_ids": [
+    "ML-01",
+    "ML-02",
+    "ML-03",
+    "ML-04",
+    "INT-01",
+    "INT-02",
+    "INT-03",
+    "INT-04",
+    "INT-05",
+    "INT-06",
+    "INT-07",
+    "UI-02",
+    "REP-01"
+  ],
+  "commands": [
+    {
+      "id": "pytest-09",
+      "kind": "pytest",
+      "args": [
+        "tests/gates/phase09"
+      ],
+      "retained": true
+    },
+    {
+      "id": "ui-09",
+      "kind": "junit-command",
+      "argv": [
+        "npm",
+        "--prefix",
+        "frontend",
+        "run",
+        "test:gate:09"
+      ],
+      "retained": true
+    }
+  ],
+  "artifacts": [
+    "engineering/evidence/phase-09/predictive-ui-coverage.csv",
+    "engineering/evidence/phase-09/predictive-visual-review.md"
+  ],
+  "review_required": true,
+  "criteria": [
+    "UI/API fixture comparisons, filters and drill-downs, uncertainty and missing data states, real job progress or status, accessibility, all active controls work, screenshots approved."
+  ],
+  "notes": "Forecast and recommendation explanations reflect real factors; do not fake progress."
+}

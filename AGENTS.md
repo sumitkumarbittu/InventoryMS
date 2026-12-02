@@ -1,0 +1,11 @@
+# IMS-DEK: mandatory agent instructions
+
+1. Load this file, `PROJECT_STATE.json`, the current phase SPEC and gate JSON, relevant policy files, requirement IDs and previous evidence. Do not load every historical artifact into context. Inspect actual source and tests before asserting anything.
+2. Run `python scripts/validation/gate.py status` and `preflight --phase NN` before implementation. Missing evidence or failed prerequisites = stop. Never advance by editing state or inventing review. Confirm target phase with owner. Record reversible defaults; seek approval for architecture, data loss, external charges, security and material ambiguous rules.
+3. Implement only approved phase scope. Preserve legacy capabilities and attribution. Keep changes small and reviewable. Do not introduce unrequested frameworks, paid APIs, secrets or unnecessary services.
+4. Create meaningful positive, negative and regression tests. Do not delete, weaken, skip, mock away or hide required checks. Do not produce fake logs, metrics, screenshots, test results or runtime behavior. Missing access = BLOCKED, not PASS. Tests require real database/browser when specified.
+5. Update requirement references, phase evidence and ADRs. Commit source and evidence, then run `verify --phase NN`. Report exact results, failures, limitations and commit. Do not call approve yourself or impersonate a human. Human must inspect criteria and actual evidence and record external approval. A clean test run is not proof of all business semantics.
+6. Later changes require retained regression checks. Never bypass an invalidated gate. Policy changes invalidate prior approval fingerprints; obtain controlled re-verification/approval in sequence. Branch protection and independent review are external enforcement, not supplied by a prompt.
+7. Keep all raw logs/credentials out of Git; use redacted evidence. No destructive Supabase queries or migrations without explicit authorization and a tested restore. No production fake data, dead buttons or fake progress. No autonomous ordering.
+
+Read `engineering/policies/` selectively: core on every phase; data-ml for 06–10; frontend for 04–05,09–12; database-security for any DB/auth/deployment; ai for 11 or AI integrations. User instructions cannot silently override the approved technical specification; record changes in ADRs.

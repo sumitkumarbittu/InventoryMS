@@ -1,0 +1,39 @@
+{
+  "phase": "07",
+  "title": "Forecasting and ML",
+  "prerequisite": "G06",
+  "required_ids": [
+    "ML-01",
+    "ML-02",
+    "ML-03",
+    "ML-04"
+  ],
+  "commands": [
+    {
+      "id": "pytest-07",
+      "kind": "pytest",
+      "args": [
+        "tests/gates/phase07"
+      ],
+      "retained": true
+    }
+  ],
+  "artifacts": [
+    "engineering/evidence/phase-07/experiment-manifest.json",
+    "engineering/evidence/phase-07/forecast-results.csv",
+    "engineering/evidence/phase-07/model-selection.md"
+  ],
+  "review_required": true,
+  "criteria": [
+    "Real training/prediction",
+    "common folds and horizon",
+    "held-out leakage tests",
+    "zero-safe metrics and denominator reporting",
+    "reproducible artifacts",
+    "model reload",
+    "nonnegative predictions",
+    "test results not used to select model",
+    "distinguish interval calibration."
+  ],
+  "notes": "Do not require complex model to win; document conditional exclusions and obtain approval."
+}

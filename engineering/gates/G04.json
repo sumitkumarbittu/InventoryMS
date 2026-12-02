@@ -1,0 +1,47 @@
+{
+  "phase": "04",
+  "title": "React foundation and design system",
+  "prerequisite": "G03",
+  "required_ids": [
+    "UI-01",
+    "UI-02",
+    "API-01",
+    "SEC-02"
+  ],
+  "commands": [
+    {
+      "id": "pytest-04",
+      "kind": "pytest",
+      "args": [
+        "tests/gates/phase04"
+      ],
+      "retained": true
+    },
+    {
+      "id": "ui-04",
+      "kind": "junit-command",
+      "argv": [
+        "npm",
+        "--prefix",
+        "frontend",
+        "run",
+        "test:gate:04"
+      ],
+      "retained": true
+    }
+  ],
+  "artifacts": [
+    "engineering/evidence/phase-04/design-system.md",
+    "engineering/evidence/phase-04/visual-review.md",
+    "engineering/evidence/phase-04/accessibility.md"
+  ],
+  "review_required": true,
+  "criteria": [
+    "Strict TypeScript, lint, build",
+    "visual approval on desktop/tablet/mobile",
+    "keyboard focus and accessibility",
+    "routes and auth shell function",
+    "design system documented."
+  ],
+  "notes": "No fake data in production; use explicitly labelled isolated fixtures."
+}

@@ -1,0 +1,40 @@
+{
+  "phase": "08",
+  "title": "Inventory decision intelligence",
+  "prerequisite": "G07",
+  "required_ids": [
+    "INT-01",
+    "INT-02",
+    "INT-03",
+    "INT-04",
+    "INT-05",
+    "INT-06",
+    "INT-07"
+  ],
+  "commands": [
+    {
+      "id": "pytest-08",
+      "kind": "pytest",
+      "args": [
+        "tests/gates/phase08"
+      ],
+      "retained": true
+    }
+  ],
+  "artifacts": [
+    "engineering/evidence/phase-08/decision-formulas.md",
+    "engineering/evidence/phase-08/decision-fixtures.md",
+    "engineering/evidence/phase-08/risk-policy.md"
+  ],
+  "review_required": true,
+  "criteria": [
+    "Independent arithmetic fixtures",
+    "edge cases and stale/missing forecast",
+    "nonnegative quantities",
+    "no double-counting",
+    "score not called probability without calibration",
+    "no automatic order execution",
+    "transactional alert lifecycle."
+  ],
+  "notes": "Specify inventory position and service-level assumptions, avoid double counting reservations."
+}
