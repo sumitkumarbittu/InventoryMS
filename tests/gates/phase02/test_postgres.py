@@ -88,6 +88,21 @@ def test_empty_upgrade_schema_and_rollback(database: tuple[Engine, str]) -> None
         assert connection.execute(text("""
             SELECT count(*) FROM information_schema.views WHERE table_schema = 'ims'
         """)).scalar_one() == 2
+        assert connection.execute(text("""
+            SELECT count(*) FROM pg_constraint AS c
+            WHERE c.contype = 'f' AND c.connamespace = 'ims'::regnamespace
+              AND NOT EXISTS (
+                  SELECT 1 FROM pg_index AS i
+                  WHERE i.indrelid = c.conrelid AND i.indisvalid
+                    AND i.indkey[0] = c.conkey[1]
+              )
+        """)).scalar_one() == 0
+        assert connection.execute(text("""
+            SELECT count(*) FROM pg_class AS c
+            JOIN pg_namespace AS n ON n.oid = c.relnamespace
+            WHERE n.nspname = 'ims' AND c.relkind = 'v'
+              AND c.reloptions @> ARRAY['security_invoker=true']
+        """)).scalar_one() == 2
         assert database_bytes(connection) > 0
     assert migrate(dsn, "downgrade").returncode == 0
     with engine.connect() as connection:
