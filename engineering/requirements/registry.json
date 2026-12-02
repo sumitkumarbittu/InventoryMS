@@ -162,20 +162,27 @@
       "00",
       "01"
     ],
-    "status": "AUDITED_PARTIAL",
+    "status": "IN_PROGRESS",
     "implementation_refs": [
       "engineering/evidence/phase-00/baseline-audit.md",
-      "engineering/evidence/phase-00/baseline-startup.md"
+      "engineering/evidence/phase-00/baseline-startup.md",
+      "backend/app/main.py",
+      "frontend/src/App.tsx",
+      "DEVELOPMENT.md"
     ],
     "api_routes": [],
     "ui_routes": [],
     "test_ids": [
-      "tests/gates/phase00/test_baseline_audit.py"
+      "tests/gates/phase00/test_baseline_audit.py",
+      "tests/gates/phase01/test_foundation.py"
     ],
     "evidence_refs": [
       "engineering/evidence/phase-00/baseline-audit.md",
       "engineering/evidence/phase-00/parity-inventory.csv",
-      "engineering/evidence/phase-00/baseline-startup.md"
+      "engineering/evidence/phase-00/baseline-startup.md",
+      "engineering/evidence/phase-01/setup.md",
+      "engineering/evidence/phase-01/ci-verification.md",
+      "engineering/evidence/phase-01/architecture-decisions.md"
     ]
   },
   {
@@ -185,12 +192,26 @@
       "01",
       "12"
     ],
-    "status": "NOT_STARTED",
-    "implementation_refs": [],
-    "api_routes": [],
-    "ui_routes": [],
-    "test_ids": [],
-    "evidence_refs": []
+    "status": "IN_PROGRESS",
+    "implementation_refs": [
+      ".github/workflows/engineering.yml",
+      "backend/requirements.lock",
+      "frontend/package-lock.json"
+    ],
+    "api_routes": [
+      "GET /api/v1/health"
+    ],
+    "ui_routes": [
+      "/"
+    ],
+    "test_ids": [
+      "tests/gates/phase01/test_foundation.py"
+    ],
+    "evidence_refs": [
+      "engineering/evidence/phase-01/setup.md",
+      "engineering/evidence/phase-01/ci-verification.md",
+      "engineering/evidence/phase-01/architecture-decisions.md"
+    ]
   },
   {
     "id": "SEC-01",
@@ -200,12 +221,22 @@
       "02",
       "12"
     ],
-    "status": "NOT_STARTED",
-    "implementation_refs": [],
+    "status": "IN_PROGRESS",
+    "implementation_refs": [
+      ".gitignore",
+      "backend/app/settings.py",
+      "backend/env.example"
+    ],
     "api_routes": [],
     "ui_routes": [],
-    "test_ids": [],
-    "evidence_refs": []
+    "test_ids": [
+      "tests/gates/phase01/test_foundation.py"
+    ],
+    "evidence_refs": [
+      "engineering/evidence/phase-01/setup.md",
+      "engineering/evidence/phase-01/ci-verification.md",
+      "engineering/evidence/phase-01/architecture-decisions.md"
+    ]
   },
   {
     "id": "SEC-02",

@@ -1,0 +1,1 @@
+"""InventoryMS backend package."""
