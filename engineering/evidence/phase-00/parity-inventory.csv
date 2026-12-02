@@ -1,0 +1,8 @@
+requirement_id,capability,backend_reference,schema_reference,ui_reference,observed_status,gap
+OPS-01,Product catalog,app.py:155-206;models.py:148-185,database_schema.sql:40-55,templates/index.html:185-212;static/js/app.js:398-457,partial,Product edit/delete controls are placeholders
+OPS-02,Warehouse capacity and utilization,app.py:101-154;models.py:112-146,database_schema.sql:26-39,templates/index.html:169-184;static/js/app.js:323-397,source_present,Live behavior untested
+OPS-03,Vendor CRUD and performance,app.py:34-100;app.py:409-419;models.py:66-110,database_schema.sql:11-25,templates/index.html:137-168;static/js/app.js:262-322,partial,Vendor edit/delete controls are placeholders
+OPS-04,Warehouse stock and adjustment,app.py:207-227;models.py:152-210,database_schema.sql:58-71,static/js/app.js:437-456,partial,No validated stock movement ledger; quantity and operation validation gaps
+OPS-05,Purchase and sales orders with items,app.py:287-332;models.py:274-329,database_schema.sql:105-133,templates/index.html:244-272;static/js/app.js:505-550,partial,Order detail control is a placeholder; writes are non-atomic
+OPS-06,Inbound and outbound shipments with items and analytics,app.py:228-285;app.py:389-475;models.py:212-271,database_schema.sql:72-104,templates/index.html:214-242;static/js/app.js:458-504,partial,Shipment detail control is a placeholder; outbound stock movement absent
+ENG-01,Baseline preservation and audit,engineering/evidence/phase-00/baseline-audit.md,engineering/evidence/phase-00/baseline-startup.md,engineering/evidence/phase-00/parity-inventory.csv,partial,IMSWeb commit and cross-repo behavior unavailable

@@ -7,12 +7,23 @@
       "03",
       "05"
     ],
-    "status": "NOT_STARTED",
-    "implementation_refs": [],
+    "status": "AUDITED_PARTIAL",
+    "implementation_refs": [
+      "app.py:155-206",
+      "models.py:148-185",
+      "database_schema.sql:40-55",
+      "templates/index.html:185-212"
+    ],
     "api_routes": [],
     "ui_routes": [],
-    "test_ids": [],
-    "evidence_refs": []
+    "test_ids": [
+      "tests/gates/phase00/test_baseline_audit.py"
+    ],
+    "evidence_refs": [
+      "engineering/evidence/phase-00/baseline-audit.md",
+      "engineering/evidence/phase-00/parity-inventory.csv",
+      "engineering/evidence/phase-00/baseline-startup.md"
+    ]
   },
   {
     "id": "OPS-02",
@@ -22,12 +33,23 @@
       "03",
       "05"
     ],
-    "status": "NOT_STARTED",
-    "implementation_refs": [],
+    "status": "AUDITED_PARTIAL",
+    "implementation_refs": [
+      "app.py:101-154",
+      "models.py:112-146",
+      "database_schema.sql:26-39",
+      "templates/index.html:169-184"
+    ],
     "api_routes": [],
     "ui_routes": [],
-    "test_ids": [],
-    "evidence_refs": []
+    "test_ids": [
+      "tests/gates/phase00/test_baseline_audit.py"
+    ],
+    "evidence_refs": [
+      "engineering/evidence/phase-00/baseline-audit.md",
+      "engineering/evidence/phase-00/parity-inventory.csv",
+      "engineering/evidence/phase-00/baseline-startup.md"
+    ]
   },
   {
     "id": "OPS-03",
@@ -37,12 +59,23 @@
       "03",
       "05"
     ],
-    "status": "NOT_STARTED",
-    "implementation_refs": [],
+    "status": "AUDITED_PARTIAL",
+    "implementation_refs": [
+      "app.py:34-100",
+      "models.py:66-110",
+      "database_schema.sql:11-25",
+      "templates/index.html:137-168"
+    ],
     "api_routes": [],
     "ui_routes": [],
-    "test_ids": [],
-    "evidence_refs": []
+    "test_ids": [
+      "tests/gates/phase00/test_baseline_audit.py"
+    ],
+    "evidence_refs": [
+      "engineering/evidence/phase-00/baseline-audit.md",
+      "engineering/evidence/phase-00/parity-inventory.csv",
+      "engineering/evidence/phase-00/baseline-startup.md"
+    ]
   },
   {
     "id": "OPS-04",
@@ -53,12 +86,22 @@
       "03",
       "05"
     ],
-    "status": "NOT_STARTED",
-    "implementation_refs": [],
+    "status": "AUDITED_PARTIAL",
+    "implementation_refs": [
+      "app.py:207-227",
+      "models.py:187-210",
+      "database_schema.sql:58-71"
+    ],
     "api_routes": [],
     "ui_routes": [],
-    "test_ids": [],
-    "evidence_refs": []
+    "test_ids": [
+      "tests/gates/phase00/test_baseline_audit.py"
+    ],
+    "evidence_refs": [
+      "engineering/evidence/phase-00/baseline-audit.md",
+      "engineering/evidence/phase-00/parity-inventory.csv",
+      "engineering/evidence/phase-00/baseline-startup.md"
+    ]
   },
   {
     "id": "OPS-05",
@@ -68,12 +111,23 @@
       "03",
       "05"
     ],
-    "status": "NOT_STARTED",
-    "implementation_refs": [],
+    "status": "AUDITED_PARTIAL",
+    "implementation_refs": [
+      "app.py:287-332",
+      "models.py:274-329",
+      "database_schema.sql:105-133",
+      "templates/index.html:244-272"
+    ],
     "api_routes": [],
     "ui_routes": [],
-    "test_ids": [],
-    "evidence_refs": []
+    "test_ids": [
+      "tests/gates/phase00/test_baseline_audit.py"
+    ],
+    "evidence_refs": [
+      "engineering/evidence/phase-00/baseline-audit.md",
+      "engineering/evidence/phase-00/parity-inventory.csv",
+      "engineering/evidence/phase-00/baseline-startup.md"
+    ]
   },
   {
     "id": "OPS-06",
@@ -83,12 +137,23 @@
       "03",
       "05"
     ],
-    "status": "NOT_STARTED",
-    "implementation_refs": [],
+    "status": "AUDITED_PARTIAL",
+    "implementation_refs": [
+      "app.py:228-285",
+      "models.py:212-271",
+      "database_schema.sql:72-104",
+      "templates/index.html:214-242"
+    ],
     "api_routes": [],
     "ui_routes": [],
-    "test_ids": [],
-    "evidence_refs": []
+    "test_ids": [
+      "tests/gates/phase00/test_baseline_audit.py"
+    ],
+    "evidence_refs": [
+      "engineering/evidence/phase-00/baseline-audit.md",
+      "engineering/evidence/phase-00/parity-inventory.csv",
+      "engineering/evidence/phase-00/baseline-startup.md"
+    ]
   },
   {
     "id": "ENG-01",
@@ -97,12 +162,21 @@
       "00",
       "01"
     ],
-    "status": "NOT_STARTED",
-    "implementation_refs": [],
+    "status": "AUDITED_PARTIAL",
+    "implementation_refs": [
+      "engineering/evidence/phase-00/baseline-audit.md",
+      "engineering/evidence/phase-00/baseline-startup.md"
+    ],
     "api_routes": [],
     "ui_routes": [],
-    "test_ids": [],
-    "evidence_refs": []
+    "test_ids": [
+      "tests/gates/phase00/test_baseline_audit.py"
+    ],
+    "evidence_refs": [
+      "engineering/evidence/phase-00/baseline-audit.md",
+      "engineering/evidence/phase-00/parity-inventory.csv",
+      "engineering/evidence/phase-00/baseline-startup.md"
+    ]
   },
   {
     "id": "ENG-02",
