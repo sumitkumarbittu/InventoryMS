@@ -80,12 +80,17 @@ function isRecord(value: unknown): value is Record<string, unknown> {
   return typeof value === 'object' && value !== null && !Array.isArray(value)
 }
 
-export async function apiGet<T>(path: ApiPath, token: string, signal?: AbortSignal): Promise<T> {
+export async function apiRequest<T>(path: string, token: string, method: 'GET' | 'POST' | 'PUT' | 'DELETE',
+  body?: unknown, signal?: AbortSignal, fullResponse = false): Promise<T> {
+  if (!path.startsWith('/api/v1/')) throw new ApiError('Invalid API path.', 0)
   let response: Response
   try {
     response = await fetch(path, {
+      method,
       signal,
-      headers: { Accept: 'application/json', Authorization: `Bearer ${token}` },
+      headers: { Accept: 'application/json', Authorization: `Bearer ${token}`,
+        ...(body === undefined ? {} : { 'Content-Type': 'application/json' }) },
+      ...(body === undefined ? {} : { body: JSON.stringify(body) }),
     })
   } catch {
     throw new ApiError('Cannot reach the API. Check the backend service.', 0)
@@ -103,10 +108,18 @@ export async function apiGet<T>(path: ApiPath, token: string, signal?: AbortSign
       : 'The request failed.'
     throw new ApiError(message, response.status)
   }
-  if (!isRecord(payload) || payload.success !== true || !('data' in payload)) {
+  if (!isRecord(payload) || payload.success !== true || (method === 'GET' && !('data' in payload))) {
     throw new ApiError('The API response did not match its contract.', response.status)
   }
-  return payload.data as T
+  return (fullResponse ? payload : payload.data) as T
+}
+
+export function apiGet<T>(path: ApiPath | string, token: string, signal?: AbortSignal): Promise<T> {
+  return apiRequest<T>(path, token, 'GET', undefined, signal)
+}
+
+export function apiGetEnvelope<T>(path: string, token: string, signal?: AbortSignal): Promise<T> {
+  return apiRequest<T>(path, token, 'GET', undefined, signal, true)
 }
 
 export async function apiHealth(signal?: AbortSignal): Promise<boolean> {

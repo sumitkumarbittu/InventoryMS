@@ -1,0 +1,33 @@
+feature,frontend_route,api_method,api_path,ui_control,browser_test,status
+Dashboard,/dashboard,GET,/api/v1/analytics/dashboard,Overview,frontend/e2e/shell.spec.ts,implemented
+Suppliers list,/vendors,GET,/api/v1/vendors,Navigation and search,frontend/e2e/operations.spec.ts,implemented
+Supplier detail,/vendors,GET,/api/v1/vendors/{vendor_id},View,frontend/e2e/operations.spec.ts,implemented
+Supplier create,/vendors,POST,/api/v1/vendors,New supplier,frontend/e2e/operations.spec.ts,implemented
+Supplier update,/vendors,PUT,/api/v1/vendors/{vendor_id},Edit,frontend/e2e/operations.spec.ts,implemented
+Supplier delete,/vendors,DELETE,/api/v1/vendors/{vendor_id},Delete supplier,frontend/e2e/operations.spec.ts,implemented
+Warehouses list,/warehouses,GET,/api/v1/warehouses,Navigation and search,frontend/e2e/operations.spec.ts,implemented
+Warehouse detail,/warehouses,GET,/api/v1/warehouses/{warehouse_id},View,frontend/e2e/operations.spec.ts,implemented
+Warehouse create,/warehouses,POST,/api/v1/warehouses,New warehouse,frontend/e2e/operations.spec.ts,implemented
+Warehouse update,/warehouses,PUT,/api/v1/warehouses/{warehouse_id},Edit,frontend/e2e/operations.spec.ts,implemented
+Products list,/products,GET,/api/v1/products,Navigation and search,frontend/e2e/operations.spec.ts,implemented
+Product detail,/products,GET,/api/v1/products/{product_id},View,frontend/e2e/operations.spec.ts,implemented
+Product create,/products,POST,/api/v1/products,New product,frontend/e2e/operations.spec.ts,implemented
+Product update,/products,PUT,/api/v1/products/{product_id},Edit,frontend/e2e/operations.spec.ts,implemented
+Stock adjustment,/products,POST,/api/v1/products/{product_id}/stock,Adjust stock,frontend/e2e/operations.spec.ts,implemented
+Orders list,/orders,GET,/api/v1/orders,Navigation and search,frontend/e2e/operations.spec.ts,implemented
+Order detail,/orders,GET,/api/v1/orders/{order_id},View and line items,frontend/e2e/operations.spec.ts,implemented
+Order create,/orders,POST,/api/v1/orders,New order,frontend/e2e/operations.spec.ts,implemented
+Shipments list,/shipments,GET,/api/v1/shipments,Navigation and search,frontend/e2e/operations.spec.ts,implemented
+Shipment detail,/shipments,GET,/api/v1/shipments/{shipment_id},View and line items,frontend/e2e/operations.spec.ts,implemented
+Shipment create,/shipments,POST,/api/v1/shipments,New shipment,frontend/e2e/operations.spec.ts,implemented
+Selected export,/products,GET,/api/v1/products,Export selected CSV,frontend/e2e/operations.spec.ts,implemented
+Search and pagination,/products,GET,/api/v1/products,Search and page navigation,frontend/e2e/operations.spec.ts,implemented
+Forecast generation,/forecast,POST,/api/v1/forecast/generate,Phase 09 predictive workspace,,deferred
+Forecast evaluation,/forecast,POST,/api/v1/forecast/evaluate,Phase 09 predictive workspace,,deferred
+Analytics workspaces,/analytics,GET,/api/v1/analytics/low-stock,Phase 09 predictive workspace,,deferred
+Vendor performance,/analytics,GET,/api/v1/analytics/vendor-performance,Phase 09 predictive workspace,,deferred
+Warehouse utilization,/analytics,GET,/api/v1/analytics/warehouse-utilization,Phase 09 predictive workspace,,deferred
+Demand supply,/analytics,GET,/api/v1/analytics/demand-supply,Phase 09 predictive workspace,,deferred
+Sales trends,/analytics,GET,/api/v1/analytics/sales-trends,Phase 09 predictive workspace,,deferred
+Top products,/analytics,GET,/api/v1/analytics/top-products,Phase 09 predictive workspace,,deferred
+Inventory turnover,/analytics,GET,/api/v1/analytics/inventory-turnover,Phase 09 predictive workspace,,deferred
