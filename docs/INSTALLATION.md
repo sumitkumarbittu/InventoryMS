@@ -73,6 +73,6 @@ The public clone includes published aggregate findings and the research code. To
 .venv/bin/python -m scripts.research.phase10
 ```
 
-Compose mounts the datasets and research output directories read-only into the API. The historical views check the outputs against their manifests. The predictive view requires the original reproducible forecast and decision checksums recorded in `engineering/evidence/phase-09/predictive-manifest.json`.
+Compose mounts the datasets and research output directories read-only into the API. On Linux, the container runs as UID `10001` and needs read access to the manifests and reports you want it to display, plus access to traverse their directories. You can also use the native development setup to read those files as your own user. The historical views check the outputs against their manifests. The predictive view requires the original reproducible forecast and decision checksums recorded in `engineering/evidence/phase-09/predictive-manifest.json`.
 
 For verification, set `IMS_TEST_DATABASE_URL` to a disposable PostgreSQL database and run the affected pytest and browser suites. Do not point tests at production. The deployment sequence and rollback are in the [runbook](../engineering/evidence/phase-13/deployment-runbook.md).

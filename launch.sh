@@ -34,8 +34,7 @@ if [[ "$action" == start && ! -e "$env_file" ]]; then
         od -An -v -N "$1" -tx1 /dev/urandom | tr -d '[:space:]'
     }
 
-    umask 077
-    temp_file=$(mktemp "${env_file}.tmp.XXXXXX")
+    temp_file=$(umask 077; mktemp "${env_file}.tmp.XXXXXX")
     trap 'rm -f -- "$temp_file"' EXIT
     project_id=$(random_hex 6)
     admin_password=$(random_hex 32)
@@ -64,6 +63,7 @@ if [[ ! "$port" =~ ^[1-9][0-9]{0,4}$ ]] || (( port > 65535 )); then
 fi
 export IMS_LOCAL_PORT="$port"
 
+mkdir -p datasets
 printf 'Starting InventoryMS. The first build downloads images and dependencies.\n'
 if ! "${compose[@]}" up --build --wait --wait-timeout 180; then
     printf '\nInventoryMS could not start. Check Docker and the build output above.\n' >&2
