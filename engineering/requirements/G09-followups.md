@@ -1,0 +1,12 @@
+# G09 owner-approved visual scope and unresolved capabilities
+
+On 2026-12-06, the owner approved the G09 predictive frontend visual scope shown in `engineering/evidence/phase-09/predictive-visual-review.md` and its real browser screenshots. This text decision does not replace the owner-controlled cryptographic G09 attestation. It does not waive the functional work below.
+
+| Blocker | Requirement | Due gate | Acceptance evidence needed |
+| --- | --- | --- | --- |
+| `RESEARCH-COVERAGE-01` | `RES-02`, `ML-02` | G10 | Reproducible, source-specific results for M5 forecasting, FreshRetailNet stockout-aware demand or risk, DataCo delivery analytics, and UCI transactional validation. Use each source's actual semantics; document representative sample selection, chronological windows, source hashes, denominators, negative findings and justified exclusions. Never merge unrelated records into a synthetic common supply chain. |
+| `SUPPLIER-RELIABILITY-01` | `INT-04` | G12 | Calculate sample count, expected versus actual delivery timing and on-time rate from eligible real delivery records. Keep supplier and source identity. Verify missing/insufficient observations display unavailable; do not turn synthetic lead times into observed reliability. |
+| `ABC-CLASSIFICATION-01` | `INT-05` | G12 | Calculate ABC classes from an explicit, valid usage-value or sales-revenue measure with product identity, currency, period, returns policy and zero-denominator handling. Test class boundaries and reconcile class totals. M5 classes remain unavailable if the M5 subset still lacks comparable observed value. |
+| `PREDICTIVE-ALERTS-01` | `INT-07`, `SEC-02` | G12 | Persist alert episodes with open, acknowledged and resolved states; enforce individual backend identity and writer permissions, transactional transitions and audit attribution. Verify concurrent/stale transitions, reader denial, revocation, rollback and effective runtime database grants. Any material permission change must follow the existing scoped G02 authorization rules before final acceptance. |
+
+These are release-blocking records in `engineering/defects.json`. Closing one requires committed implementation and test evidence, not a status-only edit. G10 cannot authorize while research coverage remains open. G12 cannot authorize while any of the other three remains open. `CREDENTIAL-01` stays open at G13 under ADR-009; its development-only risk acceptance does not close production rotation.

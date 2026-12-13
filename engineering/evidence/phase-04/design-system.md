@@ -1,0 +1,7 @@
+# G04 design system, refined 2026-12-04
+
+UI-01 and UI-02 use the [React shell](../../../frontend/src/Shell.tsx), [theme provider](../../../frontend/src/theme.tsx), [SVG icon set](../../../frontend/src/icons.tsx), [component CSS](../../../frontend/src/App.css), and [color tokens](../../../frontend/src/index.css). The authenticated API identifies reader or writer capability before React renders mutation actions. The theme provider applies the selected mode to both sign-in and workspace screens and stores only theme preference; access tokens remain in memory.
+
+The visual system uses a 230 px sidebar, one compact top bar, flat bordered surfaces with small radii, a four-metric summary row, tabular operational pages, and a restrained teal accent. The main content density and typography serve record review first. Text contrast spot checks in the [live review](refined-review/README.md) exceed 4.5:1 for selected normal-text pairs. Shared SVG icons use a 24 px stroke grid. The mobile breakpoint at 760 px turns the sidebar into a keyboard-managed drawer. Wide record tables stay inside a focusable horizontal scroll region with a visible scroll cue.
+
+The earlier dashboard screenshots in this directory remain historical fixture captures. The [48 new screenshots and manifest](refined-review/README.md) show the refined implementation with an isolated, labelled synthetic PostgreSQL fixture. No research or Supabase sandbox records were used for the new capture.

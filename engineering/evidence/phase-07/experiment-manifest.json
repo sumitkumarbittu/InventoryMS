@@ -1,0 +1,169 @@
+{
+  "code_sha256": "e3683f2df796573c2b8ba01813f8e8fe60cdf01fc7882c57055606c657fda987",
+  "horizon_days": 28,
+  "interval": {
+    "method": "validation absolute residual 90th percentile, uncalibrated across series",
+    "radius": 1.873082,
+    "test_empirical_coverage": 0.876984126984127
+  },
+  "model_local_path": "datasets/processed/phase07/selected-model.joblib",
+  "model_sha256": "ed9e6281883aa63ac44fb0df3c4552f4e7a27c7bb1e2678a41621d1a61fb8f92",
+  "phase": "07",
+  "result_sha256": "e48d08c50993f6ac2b35a9d8ed76ae60ba59c0026e6119dbbf27a4d82e382f03",
+  "seed": 607,
+  "selected_method": "xgboost",
+  "selection_metric": "pooled MAE",
+  "series_count": 24,
+  "source": "M5 only",
+  "source_sha256": "06d0d351fc021793e0c57fd214ed64e257cb481c09f0b7175f087e910f991ac7",
+  "test_metrics": {
+    "bias": -0.08354210565476193,
+    "count": 2016,
+    "mae": 0.7920006334325396,
+    "mape": 62.00764742314394,
+    "mape_count": 747,
+    "mase": 0.9910207585833561,
+    "mase_denominator": 0.7991766333580017,
+    "rmse": 1.333827720185781,
+    "wape": 92.93790902211873,
+    "wape_denominator": 1718.0
+  },
+  "test_origins": [
+    "2015-09-01",
+    "2016-01-01",
+    "2016-04-20"
+  ],
+  "validation_metrics": {
+    "arima": {
+      "bias": 0.09343211011904763,
+      "count": 2016,
+      "mae": 0.7960514603174602,
+      "mape": 58.415884793513825,
+      "mape_count": 748,
+      "mase": 1.0263235090549174,
+      "mase_denominator": 0.7756340503692627,
+      "rmse": 1.2783709022773406,
+      "wape": 91.65275522558537,
+      "wape_denominator": 1751.0
+    },
+    "ensemble": {
+      "bias": 0.019994169642857145,
+      "count": 2016,
+      "mae": 0.7216086210317461,
+      "mape": 55.930694134025515,
+      "mape_count": 748,
+      "mase": 0.9303467539727062,
+      "mase_denominator": 0.7756340503692627,
+      "rmse": 1.2345194839327456,
+      "wape": 83.08183780696744,
+      "wape_denominator": 1751.0
+    },
+    "exponential_smoothing": {
+      "bias": 0.029674982142857152,
+      "count": 2016,
+      "mae": 0.7296479851190475,
+      "mape": 60.87558185887234,
+      "mape_count": 748,
+      "mase": 0.9407116471636048,
+      "mase_denominator": 0.7756340503692627,
+      "rmse": 1.2519612209635036,
+      "wape": 84.00744363221015,
+      "wape_denominator": 1751.0
+    },
+    "gradient_boosting": {
+      "bias": 0.09940128273809525,
+      "count": 2016,
+      "mae": 0.7537327251984127,
+      "mape": 57.19921086079955,
+      "mape_count": 748,
+      "mase": 0.9717633268415392,
+      "mase_denominator": 0.7756340503692627,
+      "rmse": 1.2330698355433731,
+      "wape": 86.78042113078241,
+      "wape_denominator": 1751.0
+    },
+    "moving_average": {
+      "bias": -0.005456365079365119,
+      "count": 2016,
+      "mae": 0.7418508998015872,
+      "mape": 56.940496875376176,
+      "mape_count": 748,
+      "mase": 0.9564444720398853,
+      "mase_denominator": 0.7756340503692627,
+      "rmse": 1.2508500477022806,
+      "wape": 85.41241656196459,
+      "wape_denominator": 1751.0
+    },
+    "naive": {
+      "bias": -0.06299603174603174,
+      "count": 2016,
+      "mae": 0.84375,
+      "mape": 75.1038604146893,
+      "mape_count": 748,
+      "mase": 1.0878197000225929,
+      "mase_denominator": 0.7756340503692627,
+      "rmse": 1.498511165886232,
+      "wape": 97.14448886350657,
+      "wape_denominator": 1751.0
+    },
+    "random_forest": {
+      "bias": 0.07017596180555558,
+      "count": 2016,
+      "mae": 0.7366983923611111,
+      "mape": 57.969739577719515,
+      "mape_count": 748,
+      "mase": 0.9498015101456477,
+      "mase_denominator": 0.7756340503692627,
+      "rmse": 1.2333188040662002,
+      "wape": 84.8191866933181,
+      "wape_denominator": 1751.0
+    },
+    "seasonal": {
+      "bias": -0.005456349206349206,
+      "count": 2016,
+      "mae": 0.7703373015873016,
+      "mape": 63.23304666219105,
+      "mape_count": 748,
+      "mase": 0.9931710723898217,
+      "mase_denominator": 0.7756340503692627,
+      "rmse": 1.3479481761975443,
+      "wape": 88.692175899486,
+      "wape_denominator": 1751.0
+    },
+    "trend": {
+      "bias": 0.06121436755952381,
+      "count": 2016,
+      "mae": 0.7705219201388889,
+      "mape": 64.96000773412602,
+      "mape_count": 748,
+      "mase": 0.9934090951423032,
+      "mase_denominator": 0.7756340503692627,
+      "rmse": 1.3307984711045093,
+      "wape": 88.71343181039406,
+      "wape_denominator": 1751.0
+    },
+    "xgboost": {
+      "bias": 0.009932701884920651,
+      "count": 2016,
+      "mae": 0.7185251949404762,
+      "mape": 56.190438032237,
+      "mape_count": 748,
+      "mase": 0.9263713920223097,
+      "mase_denominator": 0.7756340503692627,
+      "rmse": 1.2112790854787692,
+      "wape": 82.72682998286693,
+      "wape_denominator": 1751.0
+    }
+  },
+  "validation_origins": [
+    "2014-11-15",
+    "2015-03-15",
+    "2015-07-01"
+  ],
+  "versions": {
+    "numpy": "2.5.5",
+    "python": "3.12.16",
+    "scikit_learn": "1.9.1",
+    "xgboost": "3.4.1"
+  }
+}

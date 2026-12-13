@@ -1,0 +1,410 @@
+{
+  "capturedAt": "2026-12-04T10:28:58.732Z",
+  "source": "live localhost React and FastAPI, no route mocks, read-only Supabase token",
+  "screenshots": [
+    {
+      "name": "overview-desktop-light",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "fullPage": false,
+      "file": "engineering/evidence/phase-04/live-design-review/overview-desktop-light.png",
+      "route": "/dashboard",
+      "theme": "light",
+      "horizontalOverflow": false,
+      "pixelSize": {
+        "width": 1440,
+        "height": 900
+      },
+      "sha256": "fee2cfaf620e159fdfaf4e006f48fc3ae5f745513046053506e301c400da36b5"
+    },
+    {
+      "name": "overview-laptop-light",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "fullPage": false,
+      "file": "engineering/evidence/phase-04/live-design-review/overview-laptop-light.png",
+      "route": "/dashboard",
+      "theme": "light",
+      "horizontalOverflow": false,
+      "pixelSize": {
+        "width": 1280,
+        "height": 800
+      },
+      "sha256": "eafd4e7c091bd4823a9a37b0b1afa150205bd74fa7404e3584d76a9886e3d1c3"
+    },
+    {
+      "name": "overview-tablet-light",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "fullPage": false,
+      "file": "engineering/evidence/phase-04/live-design-review/overview-tablet-light.png",
+      "route": "/dashboard",
+      "theme": "light",
+      "horizontalOverflow": false,
+      "pixelSize": {
+        "width": 768,
+        "height": 1024
+      },
+      "sha256": "cb4b5240260f6d8be9bfe401f28e163600ab5418317efd434c8b0495f1f80ef7"
+    },
+    {
+      "name": "overview-mobile-light",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "fullPage": false,
+      "file": "engineering/evidence/phase-04/live-design-review/overview-mobile-light.png",
+      "route": "/dashboard",
+      "theme": "light",
+      "horizontalOverflow": false,
+      "pixelSize": {
+        "width": 390,
+        "height": 844
+      },
+      "sha256": "e58dc31033894b945fd6cd7906ade33a7406abf7f88b934442193a3c8126bfb2"
+    },
+    {
+      "name": "overview-desktop-dark",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "fullPage": false,
+      "file": "engineering/evidence/phase-04/live-design-review/overview-desktop-dark.png",
+      "route": "/dashboard",
+      "theme": "dark",
+      "horizontalOverflow": false,
+      "pixelSize": {
+        "width": 1440,
+        "height": 900
+      },
+      "sha256": "0759550887f278956291df2ce1fa0b577baa073897cb27334e350dcdfe424ac1"
+    },
+    {
+      "name": "overview-laptop-dark",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "fullPage": false,
+      "file": "engineering/evidence/phase-04/live-design-review/overview-laptop-dark.png",
+      "route": "/dashboard",
+      "theme": "dark",
+      "horizontalOverflow": false,
+      "pixelSize": {
+        "width": 1280,
+        "height": 800
+      },
+      "sha256": "cbb0db1935073766a6c961686e0db8cbdbbd83a8a8edbed09186340063ec707d"
+    },
+    {
+      "name": "overview-tablet-dark",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "fullPage": false,
+      "file": "engineering/evidence/phase-04/live-design-review/overview-tablet-dark.png",
+      "route": "/dashboard",
+      "theme": "dark",
+      "horizontalOverflow": false,
+      "pixelSize": {
+        "width": 768,
+        "height": 1024
+      },
+      "sha256": "88c747d6ef26a3d140e487f8123858acba8535ea108ffed23f9e3799ceeb9821"
+    },
+    {
+      "name": "overview-mobile-dark",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "fullPage": false,
+      "file": "engineering/evidence/phase-04/live-design-review/overview-mobile-dark.png",
+      "route": "/dashboard",
+      "theme": "dark",
+      "horizontalOverflow": false,
+      "pixelSize": {
+        "width": 390,
+        "height": 844
+      },
+      "sha256": "d9d8798ef30d84e1ac43c934014cda2f22df4dd0a634f1133fe91e459d10cfc7"
+    },
+    {
+      "name": "products-desktop-light",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "fullPage": false,
+      "file": "engineering/evidence/phase-04/live-design-review/products-desktop-light.png",
+      "route": "/products",
+      "theme": "light",
+      "horizontalOverflow": false,
+      "pixelSize": {
+        "width": 1440,
+        "height": 900
+      },
+      "sha256": "0e955e41cac6eb5d28bc9e40ff6a59a5718befd688cfc206ce7ee83b2c3a346a"
+    },
+    {
+      "name": "warehouses-desktop-light",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "fullPage": false,
+      "file": "engineering/evidence/phase-04/live-design-review/warehouses-desktop-light.png",
+      "route": "/warehouses",
+      "theme": "light",
+      "horizontalOverflow": false,
+      "pixelSize": {
+        "width": 1440,
+        "height": 900
+      },
+      "sha256": "761725730e087e248e53b7c07ff81276ebd41c4f16fc23b09ad75dfe10f4e985"
+    },
+    {
+      "name": "vendors-desktop-light",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "fullPage": false,
+      "file": "engineering/evidence/phase-04/live-design-review/vendors-desktop-light.png",
+      "route": "/vendors",
+      "theme": "light",
+      "horizontalOverflow": false,
+      "pixelSize": {
+        "width": 1440,
+        "height": 900
+      },
+      "sha256": "f5cb7d33ada452abcdc49d6825c978dcf61a76bc239dc958f7293ebb1ee9bfa2"
+    },
+    {
+      "name": "orders-desktop-light",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "fullPage": false,
+      "file": "engineering/evidence/phase-04/live-design-review/orders-desktop-light.png",
+      "route": "/orders",
+      "theme": "light",
+      "horizontalOverflow": false,
+      "pixelSize": {
+        "width": 1440,
+        "height": 900
+      },
+      "sha256": "1fe2b72ad1a967208350d6a7e2fbe49eb9fbd7fc5d1eb927f579b8e6f341fe56"
+    },
+    {
+      "name": "shipments-desktop-light",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "fullPage": false,
+      "file": "engineering/evidence/phase-04/live-design-review/shipments-desktop-light.png",
+      "route": "/shipments",
+      "theme": "light",
+      "horizontalOverflow": false,
+      "pixelSize": {
+        "width": 1440,
+        "height": 900
+      },
+      "sha256": "2a31036765d49f586c0b293dfff0448bac125c4c6c0e975b49088ef90ceed3d8"
+    },
+    {
+      "name": "products-form-desktop-light",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "fullPage": true,
+      "file": "engineering/evidence/phase-04/live-design-review/products-form-desktop-light.png",
+      "route": "/products",
+      "theme": "light",
+      "horizontalOverflow": false,
+      "pixelSize": {
+        "width": 1440,
+        "height": 1023
+      },
+      "sha256": "5bf9d7721cecbe6905c955d188c7763a005e54d9b51d4e16386ab31135d8cdfd"
+    },
+    {
+      "name": "orders-form-desktop-light",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "fullPage": true,
+      "file": "engineering/evidence/phase-04/live-design-review/orders-form-desktop-light.png",
+      "route": "/orders",
+      "theme": "light",
+      "horizontalOverflow": false,
+      "pixelSize": {
+        "width": 1440,
+        "height": 1134
+      },
+      "sha256": "187fc24a3767bb3b4a31cae324eaf95d36c032c065a3329980053ce064013cb5"
+    },
+    {
+      "name": "shipments-form-desktop-light",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "fullPage": true,
+      "file": "engineering/evidence/phase-04/live-design-review/shipments-form-desktop-light.png",
+      "route": "/shipments",
+      "theme": "light",
+      "horizontalOverflow": false,
+      "pixelSize": {
+        "width": 1440,
+        "height": 1294
+      },
+      "sha256": "d7efc0b69ad9b7a1b1d8c5350fa4bee32a5458a6e29ee34b303f976b5fab236b"
+    },
+    {
+      "name": "products-mobile-light",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "fullPage": false,
+      "file": "engineering/evidence/phase-04/live-design-review/products-mobile-light.png",
+      "route": "/products",
+      "theme": "light",
+      "horizontalOverflow": false,
+      "pixelSize": {
+        "width": 390,
+        "height": 844
+      },
+      "sha256": "c0de458d8effae9fbc73127b386b468df8af559b5a0023edf51ceb1e8d979183"
+    },
+    {
+      "name": "navigation-mobile-light",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "fullPage": false,
+      "file": "engineering/evidence/phase-04/live-design-review/navigation-mobile-light.png",
+      "route": "/products",
+      "theme": "light",
+      "horizontalOverflow": false,
+      "pixelSize": {
+        "width": 390,
+        "height": 844
+      },
+      "sha256": "e279ff9c7558d463e53015487d2154b22cbd9d129afd225cc83212e8a36fd3cc"
+    },
+    {
+      "name": "product-form-mobile-light",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "fullPage": true,
+      "file": "engineering/evidence/phase-04/live-design-review/product-form-mobile-light.png",
+      "route": "/products",
+      "theme": "light",
+      "horizontalOverflow": false,
+      "pixelSize": {
+        "width": 390,
+        "height": 1379
+      },
+      "sha256": "f9c7a9c65f50e1b2c8047a057c9ff9bf84dd7b8e9354148ebc1b536e5ee6a6ba"
+    },
+    {
+      "name": "product-form-mobile-dark",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "fullPage": true,
+      "file": "engineering/evidence/phase-04/live-design-review/product-form-mobile-dark.png",
+      "route": "/products",
+      "theme": "dark",
+      "horizontalOverflow": false,
+      "pixelSize": {
+        "width": 390,
+        "height": 1379
+      },
+      "sha256": "02b7cc599675eda7c344ea1ef56b881f051e1434cddde1917263e23063826019"
+    },
+    {
+      "name": "navigation-mobile-dark",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "fullPage": false,
+      "file": "engineering/evidence/phase-04/live-design-review/navigation-mobile-dark.png",
+      "route": "/products",
+      "theme": "dark",
+      "horizontalOverflow": false,
+      "pixelSize": {
+        "width": 390,
+        "height": 844
+      },
+      "sha256": "d3d2ddb00192301eacd3c3cf9e8d4ba5194c60920b2d051a006e0b9b622b0570"
+    }
+  ],
+  "apiStatuses": [
+    {
+      "path": "/api/v1/health",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/products",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/analytics/dashboard",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/products",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/warehouses",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/vendors",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/orders",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/shipments",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/vendors",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/warehouses",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/products",
+      "status": 200
+    }
+  ],
+  "pageErrors": []
+}

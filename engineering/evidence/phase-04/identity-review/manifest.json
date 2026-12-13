@@ -1,0 +1,54 @@
+{
+  "source": "real local FastAPI and React with isolated synthetic PostgreSQL records",
+  "capturedAt": "2026-12-04T19:50:11.198Z",
+  "screenshots": [
+    {
+      "name": "overview-desktop-light",
+      "width": 1440,
+      "height": 900,
+      "sha256": "1ce0989c55e8070eb02981a4c90f38da5d87e0b4543429e67b32e320ecbf0f8a"
+    },
+    {
+      "name": "overview-laptop-light",
+      "width": 1280,
+      "height": 800,
+      "sha256": "4203d0dfa2d8542b911fd9757cca005bb01546f99bd621066638bd29d980ee1b"
+    },
+    {
+      "name": "overview-tablet-light",
+      "width": 768,
+      "height": 1024,
+      "sha256": "ff358998c019005385a09d735e52972b945880b2c402ad7d226093e5f27212fb"
+    },
+    {
+      "name": "overview-mobile-light",
+      "width": 390,
+      "height": 844,
+      "sha256": "54bf192e89860202d09b54c7c41dbd1e2272c50d039742f9788453317bd63058"
+    },
+    {
+      "name": "overview-desktop-dark",
+      "width": 1440,
+      "height": 900,
+      "sha256": "cac71571d0bd877c64b7e144951b9c9eb896a8625a67a19ca60d1f77cd718617"
+    },
+    {
+      "name": "overview-laptop-dark",
+      "width": 1280,
+      "height": 800,
+      "sha256": "4f3d22c5ac1d59c7063bfa456a9574f75d6d1dbb3e398d50dbb83de6c3646c99"
+    },
+    {
+      "name": "overview-tablet-dark",
+      "width": 768,
+      "height": 1024,
+      "sha256": "a95d306eb0325f6eeb413aebe817e1fc116c8884c7bf1a05d954323f593a46f2"
+    },
+    {
+      "name": "overview-mobile-dark",
+      "width": 390,
+      "height": 844,
+      "sha256": "9d1d7b406d7343bd83473b3bad96fd5f7db51746dada6104c0f5f5ae2cc690a9"
+    }
+  ]
+}

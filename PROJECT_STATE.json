@@ -1,0 +1,8 @@
+{
+  "schema_version": 2,
+  "initial_phase": "00",
+  "initial_status": "NOT_STARTED",
+  "authorization_model": "risk_based",
+  "authoritative_runtime_state": ".ims-dek/authorizations and reports (derived by CLI)",
+  "note": "Bootstrap declaration only. Historical implementation and CI evidence are not gate authorization."
+}

@@ -1,0 +1,39 @@
+{
+  "name": "inventoryms-frontend",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "generate:api": "node scripts/generate-api-types.mjs",
+    "check:api": "node scripts/generate-api-types.mjs --check",
+    "test:gate:04": "npm run check:api && npm run lint && npm run build && playwright test e2e/shell.spec.ts",
+    "test:gate:05": "npm run check:api && npm run lint && npm run build && python ../scripts/validation/phase05_browser.py",
+    "test:gate:06": "npm run check:api && npm run lint && npm run build && python ../scripts/validation/phase06_browser.py",
+    "test:gate:09": "npm run check:api && npm run lint && npm run build && python ../scripts/validation/phase09_browser.py",
+    "test:gate:10": "npm run check:api && npm run lint && npm run build && python ../scripts/validation/phase10_browser.py",
+    "test:gate:11": "npm run check:api && npm run lint && npm run build && python ../scripts/validation/phase11_browser.py",
+    "test:gate:12": "npm run check:api && npm run lint && npm run build && python ../scripts/validation/phase12_browser.py",
+    "lint": "oxlint src e2e vite.config.ts playwright.config.ts",
+    "typecheck": "tsc -b --pretty false",
+    "build": "npm run typecheck && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@tanstack/react-query": "5.108.4",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "7.18.7"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.14.1",
+    "@playwright/test": "1.65.2",
+    "@types/node": "^26.6.6",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "oxlint": "^1.94.0",
+    "typescript": "~7.0.2",
+    "vite": "^8.4.0"
+  }
+}

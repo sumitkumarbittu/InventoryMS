@@ -1,0 +1,8 @@
+.insights-form { display: flex; flex-wrap: wrap; align-items: end; gap: .75rem; margin: 1rem 0; }
+.insights-form label { display: grid; gap: .3rem; color: var(--ink); font-size: .84rem; font-weight: 650; }
+.insights-form input, .insights-status select { min-height: 2.4rem; padding: .4rem .55rem; border: 1px solid var(--border); border-radius: .25rem; background: var(--surface); color: var(--ink); font: inherit; }
+.insights-form input { width: 9rem; }
+.insights-status { display: inline-flex; align-items: center; gap: .5rem; margin: .5rem 0; color: var(--ink); font-size: .84rem; font-weight: 650; }
+.insights-pages { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem; margin-top: .8rem; color: var(--muted); font-size: .84rem; }
+.insights-table-hint { margin: .5rem 0; color: var(--muted); font-size: .8rem; }
+@media (max-width: 600px) { .insights-form, .insights-form label, .insights-form input { width: 100%; } }

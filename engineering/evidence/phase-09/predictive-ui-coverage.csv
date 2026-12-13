@@ -1,0 +1,13 @@
+feature,implementation,verification,evidence,status
+Authenticated reader and writer access,backend/app/predictive.py,tests/gates/phase09/test_predictive.py;frontend/e2e/predictive.spec.ts,predictive-manifest.json,verified_local
+Source identity and artifact checksums,backend/app/predictive.py,tests/gates/phase09/test_predictive.py,predictive-manifest.json,verified_local
+Forecast comparison and held-out metrics,frontend/src/pages/Predictive.tsx,frontend/e2e/predictive.spec.ts,screenshots/predictive-model-desktop-light.png,verified_local
+Series detail and uncertainty,frontend/src/pages/Predictive.tsx,frontend/e2e/predictive.spec.ts,screenshots/predictive-desktop-light.png,verified_local
+Simulated stock projection and grouping,backend/app/predictive.py;frontend/src/pages/Predictive.tsx,tests/gates/phase09/test_predictive.py;frontend/e2e/predictive.spec.ts,screenshots/predictive-mobile-light.png,verified_local
+Search sort filter and drill-down,frontend/src/pages/Predictive.tsx,frontend/e2e/predictive.spec.ts,screenshots/predictive-desktop-light.png,verified_local
+Replenishment suggestions and export,frontend/src/pages/Predictive.tsx,frontend/e2e/predictive.spec.ts,screenshots/predictive-replenishment-desktop-light.png,verified_local
+Supplier assumptions and missing reliability,frontend/src/pages/Predictive.tsx,frontend/e2e/predictive.spec.ts,screenshots/predictive-suppliers-desktop-light.png,verified_local
+Loading API failure and retry,frontend/src/pages/Predictive.tsx,frontend/e2e/predictive.spec.ts,predictive-visual-review.md,verified_local
+Responsive light and dark themes,frontend/src/pages/Predictive.css,frontend/e2e/predictive.spec.ts,screenshots/predictive-mobile-dark.png,verified_local
+Observed ABC value classification,frontend/src/pages/Predictive.tsx,tests/gates/phase09/test_predictive.py,predictive-visual-review.md,unavailable_no_observed_unit_value
+Operational predictive alert persistence,none,none,predictive-visual-review.md,deferred_requires_database_permission_review

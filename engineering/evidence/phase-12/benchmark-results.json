@@ -1,0 +1,135 @@
+{
+  "protocol": "engineering/evidence/phase-12/benchmark-protocol.md",
+  "environment": "MacBook Air M2 local fixture and InventoryMS Supabase Sandbox",
+  "local": {
+    "api_read": {
+      "samples": 100,
+      "p95_ms": 6.989,
+      "target_ms": 500
+    },
+    "api_write": {
+      "samples": 100,
+      "p95_ms": 9.925,
+      "target_ms": 1000
+    },
+    "api_search": {
+      "samples": 100,
+      "p95_ms": 8.274,
+      "target_ms": 500
+    },
+    "sql_read": {
+      "samples": 100,
+      "p95_ms": 0.52,
+      "target_ms": 200
+    },
+    "dashboard_cold": {
+      "samples": 30,
+      "p95_ms": 258.055,
+      "target_ms": 3000
+    },
+    "navigation": {
+      "samples": 100,
+      "p95_ms": 70.148,
+      "target_ms": 500
+    },
+    "browser_search": {
+      "samples": 100,
+      "p95_ms": 31.581,
+      "target_ms": 500
+    },
+    "forecast_inference": {
+      "samples": 100,
+      "p95_ms": 4.193,
+      "target_ms": 2000
+    },
+    "concurrent_users": 10,
+    "concurrent_requests": 1000,
+    "unexpected_api_error_rate": 0.0,
+    "peak_ml_rss_bytes": 230899712
+  },
+  "supabase": {
+    "api_read": {
+      "samples": 100,
+      "p95_ms": 199.625,
+      "target_ms": 500
+    },
+    "api_write": {
+      "samples": 100,
+      "p95_ms": 349.742,
+      "target_ms": 1000
+    },
+    "api_search": {
+      "samples": 100,
+      "p95_ms": 207.779,
+      "target_ms": 500
+    },
+    "sql_read": {
+      "samples": 100,
+      "p95_ms": 50.338,
+      "target_ms": 200
+    },
+    "sql_write_rollback": {
+      "samples": 100,
+      "p95_ms": 240.195
+    },
+    "database_bytes": 12572339,
+    "persistent_vendor_rows_before": 0,
+    "persistent_vendor_rows_after": 0,
+    "unexpected_api_errors": 0,
+    "concurrent_users": 10,
+    "concurrent_requests": 1000,
+    "concurrent_unexpected_error_rate": 0.0,
+    "session_pooler": {
+      "read": {
+        "max_ms": 224.681,
+        "p50_ms": 184.897,
+        "p95_ms": 199.625,
+        "p99_ms": 206.043,
+        "samples": 100,
+        "throughput_rps": 5.378,
+        "unexpected_errors": 0
+      },
+      "search": {
+        "max_ms": 234.486,
+        "p50_ms": 191.369,
+        "p95_ms": 207.779,
+        "p99_ms": 218.524,
+        "samples": 100,
+        "throughput_rps": 5.185,
+        "unexpected_errors": 0
+      },
+      "write": {
+        "max_ms": 387.424,
+        "p50_ms": 327.691,
+        "p95_ms": 349.742,
+        "p99_ms": 385.906,
+        "samples": 100,
+        "throughput_rps": 3.043,
+        "unexpected_errors": 0
+      },
+      "concurrent": {
+        "max_ms": 1851.914,
+        "p50_ms": 904.7,
+        "p95_ms": 1151.991,
+        "p99_ms": 1409.293,
+        "samples": 1000,
+        "throughput_rps": 10.779,
+        "unexpected_errors": 0
+      },
+      "cold_read_ms": 205.716,
+      "cleanup_verified": true,
+      "connection_path": "session_pooler",
+      "run_id": "b9aee02020f74ec48da02bb0d990743f"
+    }
+  },
+  "raw_sha256": {
+    "local": "27ffb01e9ab7172c9e612bb54f48fc2f8239cbdbe445606d4c132f3eea073e8f",
+    "browser": "3af3e8c5a252a1b63e6c0a5c4a1bf15b4f77044bb02edfc74c3eeba35e265079",
+    "ml": "7fac33ad66e4822f2dbf3a8b1786b9383a1ef785bb2cc53ee6db17ab1b8dc330",
+    "supabase_baseline": "02babda363e89383b9cfae8dc844cbe78c9372729e5c45ec4e15af9a4e416d24",
+    "supabase_after_query_change": "ff6c0aa0eec3fb2108b6a01045827760c5fe445cb01bad0f99bb8f195291d511",
+    "supabase_session_pooler_api": "f47fe12e0d31f5e5544b52248f2c4409072935291a8b1636a092a9b811693807",
+    "supabase_session_pooler_sql": "9cf9f9d5e1db07a800116e8856962fc12e206424374326219b3413a12d9c2c33",
+    "supabase_fixture_cleanup": "855334669dae8677b3c8675f3520ee3a755adb72f67f7c89084f194616bc0aea"
+  }
+}

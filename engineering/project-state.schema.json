@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "IMS-DEK bootstrap state",
+  "type": "object",
+  "required": ["schema_version", "initial_phase", "initial_status", "authorization_model", "authoritative_runtime_state", "note"],
+  "properties": {
+    "schema_version": {"const": 2},
+    "initial_phase": {"const": "00"},
+    "initial_status": {"const": "NOT_STARTED"},
+    "authorization_model": {"const": "risk_based"},
+    "authoritative_runtime_state": {"const": ".ims-dek/authorizations and reports (derived by CLI)"},
+    "note": {"type": "string", "minLength": 1}
+  },
+  "additionalProperties": false
+}

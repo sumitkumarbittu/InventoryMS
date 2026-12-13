@@ -1,0 +1,38 @@
+{
+  "phase": "02",
+  "title": "Supabase PostgreSQL migration",
+  "prerequisite": "G01",
+  "required_ids": [
+    "DB-01",
+    "DB-02",
+    "SEC-01",
+    "OPS-04"
+  ],
+  "commands": [
+    {
+      "id": "pytest-02",
+      "kind": "pytest",
+      "args": [
+        "tests/gates/phase02"
+      ],
+      "retained": true
+    }
+  ],
+  "artifacts": [
+    "engineering/evidence/phase-02/schema-reconciliation.md",
+    "engineering/evidence/phase-02/restore-drill.md",
+    "engineering/evidence/phase-02/supabase-budget.md"
+  ],
+  "criteria": [
+    "Empty upgrade and rollback policy tested",
+    "declared fresh baseline schema and zero-row counts reconcile; any later legacy migration needs separate source reconciliation",
+    "constraints and concurrent stock changes tested",
+    "backup restored to separate DB",
+    "actual Supabase connectivity verified",
+    "budget and least privilege documented."
+  ],
+  "notes": "No destructive remote testing; use disposable local database for destructive tests.",
+  "human_decisions": [
+    "security_sensitive_permissions"
+  ]
+}

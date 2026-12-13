@@ -1,0 +1,46 @@
+.predictive-notice { margin: 0 0 1rem; padding: .7rem .9rem; border-left: 3px solid var(--accent); background: var(--surface); color: var(--ink); }
+.predictive-tabs { display: flex; gap: .25rem; overflow-x: auto; border-bottom: 1px solid var(--border); margin-bottom: 1rem; }
+.predictive-tabs button { flex: none; border: 0; border-bottom: 2px solid transparent; padding: .75rem 1rem; background: none; color: var(--muted); font: inherit; cursor: pointer; }
+.predictive-tabs button.active { border-bottom-color: var(--accent); color: var(--ink); font-weight: 650; }
+.predictive-tabs button:focus-visible, .predictive-row-link:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.predictive-layout { display: grid; grid-template-columns: minmax(0, 1.9fr) minmax(0, 1fr); gap: 1rem; align-items: start; }
+.predictive-layout .panel { min-width: 0; }
+.predictive-layout .data-table th, .predictive-layout .data-table td { padding: .72rem .55rem; }
+.predictive-mobile-records { display: none; }
+.predictive-filters { display: flex; flex-wrap: wrap; align-items: end; gap: .8rem; margin: .8rem 0 1rem; }
+.predictive-filters label { display: grid; gap: .25rem; color: var(--muted); font-size: .85rem; }
+.predictive-filters input:not([type=checkbox]), .predictive-filters select { min-height: 2.35rem; border: 1px solid var(--border); border-radius: 4px; padding: .4rem .55rem; background: var(--surface); color: var(--ink); font: inherit; }
+.predictive-filters .predictive-check { display: flex; align-items: center; gap: .35rem; min-height: 2.35rem; color: var(--ink); }
+.predictive-row-link { border: 0; padding: .2rem 0; background: none; color: var(--accent); text-align: left; font: inherit; font-weight: 600; cursor: pointer; overflow-wrap: anywhere; }
+.predictive-chart svg { width: 100%; height: 190px; border-bottom: 1px solid var(--border); }
+.predictive-chart polyline { stroke-width: 2; }
+.predictive-chart .observed-line { stroke: var(--ink); }
+.predictive-chart .predicted-line { stroke: var(--accent); }
+.predictive-legend { display: flex; gap: 1rem; flex-wrap: wrap; margin: .7rem 0; color: var(--muted); font-size: .83rem; }
+.predictive-legend span { display: inline-flex; align-items: center; gap: .3rem; }
+.predictive-legend i { width: 1.1rem; border-top: 2px solid; }
+.predictive-legend .observed-key { border-color: var(--ink); }
+.predictive-legend .predicted-key { border-color: var(--accent); }
+.predictive-detail-facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .6rem; margin: .8rem 0; }
+.predictive-detail-facts div { border-top: 1px solid var(--border); padding-top: .4rem; }
+.predictive-detail-facts dt { color: var(--muted); font-size: .78rem; }
+.predictive-detail-facts dd { margin: .2rem 0 0; font-weight: 650; }
+.predictive-job { display: grid; gap: .25rem; border-top: 1px solid var(--border); padding-top: .8rem; color: var(--muted); font-size: .85rem; }
+.predictive-job strong { color: var(--ink); }
+.predictive-notifications { margin-top: 1rem; }
+.predictive-notifications ul { list-style: none; padding: 0; margin: 0; }
+.predictive-notifications li { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem; border-top: 1px solid var(--border); padding: .55rem 0; }
+.predictive-notifications li span { color: var(--muted); }
+@media (max-width: 1100px) { .predictive-layout { grid-template-columns: 1fr; } }
+@media (max-width: 760px) {
+  .predictive-tabs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); overflow: visible; }
+  .predictive-tabs button { white-space: normal; text-align: left; }
+  .predictive-filters label:not(.predictive-check) { width: 100%; }
+  .predictive-filters input:not([type=checkbox]), .predictive-filters select { width: 100%; }
+  .predictive-table { display: none; }
+  .predictive-mobile-records { display: grid; }
+  .predictive-mobile-records article { border-top: 1px solid var(--border); padding: .7rem 0; }
+  .predictive-mobile-records dl { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .55rem; margin: .55rem 0 0; }
+  .predictive-mobile-records dt { color: var(--muted); font-size: .78rem; }
+  .predictive-mobile-records dd { margin: .15rem 0 0; font-weight: 600; }
+}

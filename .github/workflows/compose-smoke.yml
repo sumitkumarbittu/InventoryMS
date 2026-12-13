@@ -1,0 +1,42 @@
+name: Fresh clone smoke test
+
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  compose:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      IMS_NO_BROWSER: '1'
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '24'
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - name: Install browser test dependencies
+        working-directory: frontend
+        run: |
+          npm ci --no-audit --no-fund
+          npx playwright install --with-deps chromium
+      - name: Install and exercise the application
+        run: |
+          bash -n launch.sh
+          bash -n 'Launch InventoryMS.command'
+          ./launch.sh
+          supplier=$(node frontend/scripts/smoke-compose.mjs)
+          ./launch.sh stop
+          ./launch.sh
+          IMS_COMPOSE_EXPECT_SUPPLIER="$supplier" node frontend/scripts/smoke-compose.mjs
+      - name: Show service status on failure
+        if: failure()
+        run: test ! -f .inventoryms.env || ./launch.sh status
+      - name: Stop the isolated stack
+        if: always()
+        run: test ! -f .inventoryms.env || ./launch.sh stop

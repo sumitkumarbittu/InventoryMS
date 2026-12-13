@@ -1,0 +1,7 @@
+{
+  "phase": "09",
+  "observed_source": "m5",
+  "stock_source": "synthetic_phase06",
+  "forecast_result_sha256": "e48d08c50993f6ac2b35a9d8ed76ae60ba59c0026e6119dbbf27a4d82e382f03",
+  "decision_sample_sha256": "f0d91193a4aa7ac2de31656150138898c1a7120e99c1254bf27b47af900ecd1e"
+}

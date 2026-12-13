@@ -1,0 +1,11 @@
+[tool.pytest.ini_options]
+testpaths = ["tests/gates/phase01"]
+
+[tool.ruff]
+line-length = 88
+target-version = "py312"
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+files = ["backend"]

@@ -1,0 +1,40 @@
+[
+  {
+    "dataset": "freshretail",
+    "task": "next-day stockout-risk flag from preceding 7 observed days",
+    "test_rows": 360,
+    "observed_stockout_rows": 128,
+    "flagged_rows": 286,
+    "precision": 0.402098,
+    "recall": 0.898438,
+    "baseline_all_negative_recall": 0,
+    "true_positive": 115,
+    "false_positive": 171,
+    "false_negative": 13,
+    "limitation": "Normalized sales amounts are censored under stockout; no uncensored demand accuracy claim."
+  },
+  {
+    "dataset": "dataco",
+    "task": "delivery-duration and lateness descriptive test",
+    "test_rows": 1684,
+    "training_median_actual_days": 3.0,
+    "scheduled_days_mae": 1.302257,
+    "training_median_days_mae": 1.396081,
+    "observed_late_rate": 0.586105,
+    "provided_risk_label_rate": 0.557601,
+    "risk_label_disagreements": 48,
+    "limitation": "Provided late_risk_label is not identical to actual_days > scheduled_days; no supplier identity in this adapter."
+  },
+  {
+    "dataset": "uci",
+    "task": "causal 28-day moving-average transaction-volume validation",
+    "test_dates": 91,
+    "selected_stock_codes": 20,
+    "evaluated_code_days": 1820,
+    "mae_units_per_code_day": 2.255612,
+    "wape": 183.760711,
+    "observed_positive_units": 2234.0,
+    "returns_excluded": 489,
+    "limitation": "Sampled transactions are not complete inventory demand; zero recorded sales may mean missing exposure."
+  }
+]

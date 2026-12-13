@@ -1,0 +1,7 @@
+# G13 academic reconciliation
+
+The original 26-page September 2026 synopsis is credited to Tanisha Parveen under Dr. Prabh Deep Singh at Graphic Era Deemed to be University, Dehradun, team MP2026CSE308. The source PDF SHA-256 and page-to-requirement mapping are in `engineering/requirements/SOURCE_MAP.md`; its license remains separate from the repository's MIT software license. `ATTRIBUTION.md` records the owner's separate software licensing statement.
+
+The owner-approved implementation replaces the synopsis's Flask/static frontend proposal with FastAPI, React and Supabase PostgreSQL. The legacy baseline remains preserved. The final [academic report](../../../docs/ACADEMIC_REPORT.md) describes the actual functionality, source-specific datasets, chronological evaluation, weak/negative research findings and remaining release limits. [Research findings](../../../docs/RESEARCH_REPORT.md) preserves M5 held-out WAPE 92.938% and the paired policy outcomes without claiming a monetary or generalizable improvement. [Dataset rights](../../../docs/DATASET_RIGHTS.md) keeps the publisher licenses and missing M5 redistribution grant separate.
+
+The original synopsis is unchanged. Any typographical or heading inconsistencies are treated as source-document issues rather than silently rewritten. The [traceability matrix](final-traceability.csv) marks deployment unverified until real external evidence exists. No production deployment, academic publication or additional ownership claim is inferred from this document.

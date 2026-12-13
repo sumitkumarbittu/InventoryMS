@@ -1,0 +1,73 @@
+x-backend: &backend
+  build:
+    context: .
+    dockerfile: docker/backend.Dockerfile
+
+services:
+  db:
+    image: postgres:17
+    network_mode: none
+    command: [postgres, -c, listen_addresses=localhost]
+    environment:
+      POSTGRES_DB: inventoryms
+      POSTGRES_PASSWORD: ${IMS_LOCAL_DB_ADMIN_PASSWORD:?Run ./launch.sh}
+      POSTGRES_INITDB_ARGS: --auth-local=scram-sha-256 --auth-host=scram-sha-256
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+      - postgres-socket:/var/run/postgresql
+    healthcheck:
+      test: [CMD, pg_isready, -h, 127.0.0.1, -U, postgres, -d, inventoryms]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+
+  setup:
+    <<: *backend
+    network_mode: none
+    command: [python, -m, docker.bootstrap]
+    environment:
+      IMS_DATABASE_URL: postgresql://postgres:${IMS_LOCAL_DB_ADMIN_PASSWORD:?Run ./launch.sh}@/inventoryms?host=/var/run/postgresql
+      IMS_LOCAL_DB_RUNTIME_PASSWORD: ${IMS_LOCAL_DB_RUNTIME_PASSWORD:?Run ./launch.sh}
+      IMS_LOCAL_WRITER_PASSWORD: ${IMS_LOCAL_WRITER_PASSWORD:?Run ./launch.sh}
+    volumes:
+      - postgres-socket:/var/run/postgresql:ro
+    depends_on:
+      db:
+        condition: service_healthy
+
+  api:
+    <<: *backend
+    environment:
+      IMS_ENVIRONMENT: development
+      IMS_RUNTIME_DATABASE_URL: postgresql://ims_runtime:${IMS_LOCAL_DB_RUNTIME_PASSWORD:?Run ./launch.sh}@/inventoryms?host=/var/run/postgresql
+    volumes:
+      - postgres-socket:/var/run/postgresql:ro
+      - ./engineering/evidence:/app/engineering/evidence:ro
+      - ./datasets:/app/datasets:ro
+    depends_on:
+      setup:
+        condition: service_completed_successfully
+    healthcheck:
+      test: [CMD, python, -c, "from urllib.request import urlopen; urlopen('http://127.0.0.1:8000/api/v1/ready', timeout=3)"]
+      interval: 3s
+      timeout: 5s
+      retries: 20
+
+  web:
+    build:
+      context: .
+      dockerfile: docker/web.Dockerfile
+    ports:
+      - "127.0.0.1:${IMS_LOCAL_PORT:-8080}:8080"
+    depends_on:
+      api:
+        condition: service_healthy
+    healthcheck:
+      test: [CMD, wget, -q, -O, /dev/null, "http://127.0.0.1:8080/api/v1/ready"]
+      interval: 3s
+      timeout: 5s
+      retries: 20
+
+volumes:
+  postgres-data:
+  postgres-socket:

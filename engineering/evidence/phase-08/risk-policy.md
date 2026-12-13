@@ -1,0 +1,7 @@
+# Phase 08 risk and alert policy
+
+The risk score is a **heuristic**, never a probability. It follows projected cumulative demand before replenishment arrives, adds only scheduled inbound quantities on their arrival day, finds the most negative projected balance, and scales its deficit against lead-time demand plus safety stock to a bounded 0–100 score. No stockout probability calibration exists. A zero score only means this projection did not fall below zero under its stated assumptions.
+
+The local SQLite alert ledger in `scripts/intelligence/phase08.py` provides atomic upsert and compare-and-transition operations. Allowed states are `open`, `acknowledged`, then `resolved`, with direct `open` to `resolved` allowed. The actor is recorded on each successful transition. A resolved alert stays resolved under the same episode key; a later episode needs a new key. Tests check stale transition failure, terminal state, actor change and invalid transitions. This ledger is isolated research infrastructure under a temporary test path, not the operational Supabase alert store. Phase 09 must implement the operational API and database lifecycle with reviewed permissions before presenting persisted predictive alerts to application users.
+
+Neither the decision engine nor alert ledger can create a purchase order. InventoryMS requires a human writer action for any operational order. The separate research M5 and synthetic stock identities remain visible in every decision row.

@@ -1,0 +1,64 @@
+{
+  "code_sha256": "69f83b953e9ab31c4910531dbbdffe903af44a221c7598b1ab431926068037a8",
+  "common_assumptions": {
+    "arrival": "before demand on order day plus lead days",
+    "cost": "unit-days; no monetary cost assumed",
+    "horizon_days": 28,
+    "orders_after_horizon": "not issued",
+    "review_coverage_days": 14,
+    "safety_units": 2,
+    "unfilled_demand": "lost sales, no backorders"
+  },
+  "daily_rows": 4032,
+  "database_writes": 0,
+  "experiment": "phase10-historical-replay",
+  "input_sha256": {
+    "datasets/dataco/manifest.json": "79ab3483af46cbc186c016213ee0367cfd41855ec59288885c62686e6e76e7a0",
+    "datasets/freshretail/manifest.json": "046d1a4c574c7856c205374193a2529b2cc63c3cd5eba048e9ab0a86e9caf115",
+    "datasets/m5/manifest.json": "06c1b2a5df5afc4bff92d0c374e757d005628af6966079e1f9431e21c1604ca3",
+    "datasets/processed/phase06/dataco.parquet": "0925ebd783b7652ed4afb6536ef848af5351758eb61318f57eab0d919d615174",
+    "datasets/processed/phase06/freshretail.parquet": "f461de8f9b2eb3271ee61da628a757007452ac714ced09c0a6fee9caf4461c57",
+    "datasets/processed/phase06/m5.parquet": "06d0d351fc021793e0c57fd214ed64e257cb481c09f0b7175f087e910f991ac7",
+    "datasets/processed/phase06/report.json": "72212c5fb96b5f5c7ca1044551d07cb00fcf12a24d271dce44f4a65efbee0eaf",
+    "datasets/processed/phase06/synthetic_inventory.parquet": "ad9f941457bc73ac96819068c0704b9d0e21e9f1e873ed2e7f40a39be94cb296",
+    "datasets/processed/phase06/uci.parquet": "97966aa128920bb6bef366880362a7c41c31a68e997d29729985191e8448c32d",
+    "datasets/uci/manifest.json": "53b1da91eef606c2f2b82f5871bfbfd4e674cea5bcb98959ec716f31a4e525a9",
+    "engineering/evidence/phase-07/experiment-manifest.json": "793ce17f3681d74495e8ddcc69a1672d3ce873e9dc5f781f014cf3b810778fa6",
+    "engineering/evidence/phase-07/forecast-results.csv": "e48d08c50993f6ac2b35a9d8ed76ae60ba59c0026e6119dbbf27a4d82e382f03"
+  },
+  "m5": {
+    "forecast_mae": 0.792001,
+    "forecast_observations": 2016,
+    "forecast_rmse": 1.333828,
+    "forecast_wape": 92.937909,
+    "selected_method": "xgboost",
+    "series_count": 24,
+    "test_origins": [
+      "2015-09-01",
+      "2016-01-01",
+      "2016-04-20"
+    ]
+  },
+  "observed_sources": [
+    "m5",
+    "freshretail",
+    "dataco",
+    "uci"
+  ],
+  "output_sha256": {
+    "policy-comparison.svg": "d436f856b651b60c3096d0c8e9ff747d7af0e56aa23b1264f50944a26d0ca23b",
+    "policy-daily.csv": "4d62480cfcc77eed9cd767977a614368d38922eb70922c595cff2f96304cccb5",
+    "policy-results.csv": "bd2cb347514f243dddc2813d390d69e6e79a660a75925f90fa9d7bf5fcb5e277",
+    "source-evaluations.json": "53406beb053c71aade1d7cd853460bd0f611a2cb011ad9b08e70ca4aaa86aa47"
+  },
+  "policies": [
+    "fixed_threshold",
+    "forecast_assisted"
+  ],
+  "pyarrow": "26.0.1",
+  "python": "3.12.16",
+  "result_rows": 144,
+  "scenario_count": 72,
+  "seed": 610,
+  "synthetic_source": "phase06 synthetic inventory and supplier lead days"
+}

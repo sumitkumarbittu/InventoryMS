@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 310" role="img" aria-label="Policy fill rate and average inventory comparison">
+<rect width="900" height="310" fill="#ffffff"/>
+<style>text{font-family:Arial,sans-serif;fill:#1d2935;font-size:14px}.small{font-size:12px;fill:#526272}.title{font-size:18px;font-weight:700}</style>
+<text x="28" y="35" class="title">Historical replenishment comparison</text>
+<text x="28" y="58" class="small">72 paired M5 scenarios; observed demand, synthetic stock and lead days</text>
+<text x="28" y="105" class="title">Fill rate</text>
+<text x="28" y="130" class="small">fixed threshold</text>
+<rect x="28" y="139" width="360" height="24" fill="#edf1f3"/>
+<rect x="28" y="139" width="344.075" height="24" fill="#253b4b"/>
+<text x="393" y="158" class="small">95.58%</text>
+<text x="28" y="207" class="small">forecast assisted</text>
+<rect x="28" y="216" width="360" height="24" fill="#edf1f3"/>
+<rect x="28" y="216" width="344.703" height="24" fill="#087e82"/>
+<text x="393" y="235" class="small">95.75%</text>
+<text x="468" y="105" class="title">Average closing inventory</text>
+<text x="468" y="130" class="small">fixed threshold</text>
+<rect x="468" y="139" width="360" height="24" fill="#edf1f3"/>
+<rect x="468" y="139" width="231.395" height="24" fill="#253b4b"/>
+<text x="833" y="158" class="small">64.28 units</text>
+<text x="468" y="207" class="small">forecast assisted</text>
+<rect x="468" y="216" width="360" height="24" fill="#edf1f3"/>
+<rect x="468" y="216" width="231.387" height="24" fill="#087e82"/>
+<text x="833" y="235" class="small">64.27 units</text>
+<text x="28" y="293" class="small">Bars start at zero. Inventory costs use unit-days, not currency.</text></svg>

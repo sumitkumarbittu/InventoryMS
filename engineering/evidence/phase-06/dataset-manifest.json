@@ -1,0 +1,230 @@
+{
+  "code_sha256": "e73998d2f2d065a02cec5b61f163fb094145dc3bd6f6680332968fc64cc989a1",
+  "dataset_root": "datasets/ (ignored; raw and processed stay local)",
+  "dependencies": {
+    "openpyxl": "3.1.5",
+    "pyarrow": "26.0.1"
+  },
+  "exploratory_measures": {
+    "dataco": "late-delivery risk labels",
+    "freshretail": "normalized observed sales",
+    "m5": "observed item sales",
+    "uci": "positive transaction units"
+  },
+  "local_report_sha256": "72212c5fb96b5f5c7ca1044551d07cb00fcf12a24d271dce44f4a65efbee0eaf",
+  "observed_on": "2026-12-05",
+  "phase": "06",
+  "processed": {
+    "dataco": {
+      "bytes": 148519,
+      "date_range": [
+        "2015-01-01",
+        "2018-01-31"
+      ],
+      "rows": 18052,
+      "sha256": "0925ebd783b7652ed4afb6536ef848af5351758eb61318f57eab0d919d615174",
+      "simulated": false,
+      "split": {
+        "test_end": "2018-01-31",
+        "train_end": "2017-02-26",
+        "validation_end": "2017-08-14"
+      }
+    },
+    "freshretail": {
+      "bytes": 12736,
+      "date_range": [
+        "2024-03-28",
+        "2024-07-02"
+      ],
+      "rows": 2328,
+      "sha256": "f461de8f9b2eb3271ee61da628a757007452ac714ced09c0a6fee9caf4461c57",
+      "simulated": false,
+      "split": {
+        "test_end": "2024-07-02",
+        "train_end": "2024-06-02",
+        "validation_end": "2024-06-17"
+      }
+    },
+    "m5": {
+      "bytes": 104562,
+      "date_range": [
+        "2011-01-29",
+        "2016-05-22"
+      ],
+      "rows": 46584,
+      "sha256": "06d0d351fc021793e0c57fd214ed64e257cb481c09f0b7175f087e910f991ac7",
+      "simulated": false,
+      "split": {
+        "test_end": "2016-05-22",
+        "train_end": "2014-10-17",
+        "validation_end": "2015-08-04"
+      }
+    },
+    "synthetic_inventory": {
+      "bytes": 2585,
+      "date_range": null,
+      "rows": 24,
+      "sha256": "ad9f941457bc73ac96819068c0704b9d0e21e9f1e873ed2e7f40a39be94cb296",
+      "simulated": true,
+      "split": null
+    },
+    "uci": {
+      "bytes": 174951,
+      "date_range": [
+        "2009-12-01",
+        "2011-12-09"
+      ],
+      "rows": 21348,
+      "sha256": "97966aa128920bb6bef366880362a7c41c31a68e997d29729985191e8448c32d",
+      "simulated": false,
+      "split": {
+        "test_end": "2011-12-09",
+        "train_end": "2011-05-09",
+        "validation_end": "2011-08-24"
+      }
+    }
+  },
+  "quality": {
+    "dataco": {
+      "late_delivery_risk_labels": 9870
+    },
+    "freshretail": {
+      "stockout_censored_rows": 1012,
+      "zero_observed_sales_rows": 139
+    },
+    "m5": {
+      "missing_observed_sales_rows": 0,
+      "zero_observed_sales_rows": 31507
+    },
+    "uci": {
+      "return_rows": 489
+    }
+  },
+  "reproducibility": {
+    "byte_identical_parquet_outputs": 5,
+    "unchanged_report": true,
+    "unchanged_source_and_code_runs": 2
+  },
+  "resource_measurement": {
+    "available_bytes_after": 2963472384,
+    "available_bytes_before": 3030331392,
+    "peak_resident_bytes": 281034752,
+    "processed_parquet_bytes": 443353
+  },
+  "rights": {
+    "dataco": "Mendeley version 5, DOI 10.17632/8gx2fvg2k6.5, CC BY 4.0",
+    "freshretail": "publisher card states CC BY 4.0; Dingdong-Inc",
+    "m5": "Kaggle competition terms; source version and redistribution rights not pinned",
+    "uci": "UCI dataset, DOI 10.24432/C5CG6D, CC BY 4.0"
+  },
+  "source_provenance": {
+    "dataco": {
+      "files": [
+        {
+          "bytes": 95910149,
+          "path": "raw/DataCoSupplyChainDataset.csv",
+          "sha256": "fa6d022ed437155e1a2f0378710602848703c8a7f203f7ff5d77805bf8480aa6"
+        },
+        {
+          "bytes": 3444,
+          "path": "raw/DescriptionDataCoSupplyChain.csv",
+          "sha256": "9828e34669bd6d77e3b4463364cc44a5d52446b5e246fc258758cfe592566c4b"
+        }
+      ],
+      "manifest_sha256": "79ab3483af46cbc186c016213ee0367cfd41855ec59288885c62686e6e76e7a0",
+      "source": "https://data.mendeley.com/datasets/8gx2fvg2k6/5",
+      "version": "5"
+    },
+    "freshretail": {
+      "files": [
+        {
+          "bytes": 4871,
+          "path": "dataset_card.md",
+          "sha256": "6e2e9bef4562855b7ea0ffec30d2cb5de485f87f33856d3dcd084eb0b71ddec9"
+        },
+        {
+          "bytes": 8440124,
+          "path": "raw/eval.parquet",
+          "sha256": "1b118840664280c6b88bffc84c80ee1f54c05d911e354b7599e5da10995e960e"
+        },
+        {
+          "bytes": 106436287,
+          "path": "raw/train.parquet",
+          "sha256": "6706832db892bbae4969c19d87e07975d2543d2ba7d7d4756360654785de5a3d"
+        }
+      ],
+      "manifest_sha256": "046d1a4c574c7856c205374193a2529b2cc63c3cd5eba048e9ab0a86e9caf115",
+      "source": "https://huggingface.co/datasets/Dingdong-Inc/FreshRetailNet-50K",
+      "version": "08c1fab7f9257bc73679d415d65d644165d351d4"
+    },
+    "m5": {
+      "files": [
+        {
+          "bytes": 48009163,
+          "path": "m5-forecasting-accuracy.zip",
+          "sha256": "0349ba38a2efd30d0f5acc6394c1110e140e1a990c650d7b5ca44c5b25dd12f5"
+        },
+        {
+          "bytes": 103469,
+          "path": "raw/calendar.csv",
+          "sha256": "d12b5914ef03e66649adf5dd9e996e6602251c22b7a6af8f1f7e3aa12f8860f5"
+        },
+        {
+          "bytes": 121736518,
+          "path": "raw/sales_train_evaluation.csv",
+          "sha256": "4b4a47c44c38380d2a9168216fea8c9ff2f31b1ddb772f8a0995952a038b8aa0"
+        },
+        {
+          "bytes": 120007726,
+          "path": "raw/sales_train_validation.csv",
+          "sha256": "f368e66ed1dbecb48b2cc8fc589bf68b3deddbbb36bf5c88b4d6d0a09b9b6724"
+        },
+        {
+          "bytes": 5228786,
+          "path": "raw/sample_submission.csv",
+          "sha256": "eb7597afbec367475ef25dc6dbbc009b8faa47fa2107252c72a029e3cdf72343"
+        },
+        {
+          "bytes": 203395785,
+          "path": "raw/sell_prices.csv",
+          "sha256": "9da3ad1f8b8ccacdbdc70612191dd375ec24a4ac6625c24b75b3bc60b0bed2ef"
+        }
+      ],
+      "manifest_sha256": "06c1b2a5df5afc4bff92d0c374e757d005628af6966079e1f9431e21c1604ca3",
+      "source": "https://www.kaggle.com/competitions/m5-forecasting-accuracy/data",
+      "version": null
+    },
+    "uci": {
+      "files": [
+        {
+          "bytes": 45622418,
+          "path": "online_retail_ii.zip",
+          "sha256": "572e36277c2390fbfde10664750731e0a86f55e33470d91919085f0408e67bfb"
+        },
+        {
+          "bytes": 45622278,
+          "path": "raw/online_retail_II.xlsx",
+          "sha256": "bcbe73b35f5b7babf197fb0cb983a11f5d9ff929078d4aa53d171b1f2df2e980"
+        }
+      ],
+      "manifest_sha256": "53b1da91eef606c2f2b82f5871bfbfd4e674cea5bcb98959ec716f31a4e525a9",
+      "source": "https://archive.ics.uci.edu/dataset/502/online+retail+ii",
+      "version": null
+    }
+  },
+  "supabase": {
+    "full_datasets_imported": false,
+    "raw_records_uploaded_by_phase06": 0
+  },
+  "synthetic_inventory": {
+    "fields_simulated": [
+      "supplier_id",
+      "on_hand",
+      "lead_days"
+    ],
+    "historical_stockout_claimed": false,
+    "observed_source_link": "m5 series ID only",
+    "records": 24,
+    "seed": 606
+  }
+}

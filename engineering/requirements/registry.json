@@ -1,0 +1,1351 @@
+[
+  {
+    "id": "OPS-01",
+    "requirement": "Product catalog CRUD and detail",
+    "phases": [
+      "00",
+      "03",
+      "05"
+    ],
+    "status": "IN_PROGRESS",
+    "implementation_refs": [
+      "app.py:155-206",
+      "models.py:148-185",
+      "database_schema.sql:40-55",
+      "templates/index.html:185-212",
+      "backend/app/operations.py",
+      "frontend/src/pages/ResourcePage.tsx"
+    ],
+    "api_routes": [],
+    "ui_routes": [],
+    "test_ids": [
+      "tests/gates/phase00/test_baseline_audit.py",
+      "tests/gates/phase03/test_operations.py",
+      "tests/gates/phase05/test_coverage.py"
+    ],
+    "evidence_refs": [
+      "engineering/evidence/phase-00/baseline-audit.md",
+      "engineering/evidence/phase-00/parity-inventory.csv",
+      "engineering/evidence/phase-00/baseline-startup.md",
+      "engineering/evidence/phase-03/api-parity.csv",
+      "engineering/evidence/phase-05/operational-ui-coverage.csv"
+    ]
+  },
+  {
+    "id": "OPS-02",
+    "requirement": "Warehouse CRUD, capacity and utilization",
+    "phases": [
+      "00",
+      "03",
+      "05"
+    ],
+    "status": "IN_PROGRESS",
+    "implementation_refs": [
+      "app.py:101-154",
+      "models.py:112-146",
+      "database_schema.sql:26-39",
+      "templates/index.html:169-184",
+      "backend/app/operations.py",
+      "frontend/src/pages/ResourcePage.tsx"
+    ],
+    "api_routes": [],
+    "ui_routes": [],
+    "test_ids": [
+      "tests/gates/phase00/test_baseline_audit.py",
+      "tests/gates/phase03/test_operations.py",
+      "tests/gates/phase05/test_coverage.py"
+    ],
+    "evidence_refs": [
+      "engineering/evidence/phase-00/baseline-audit.md",
+      "engineering/evidence/phase-00/parity-inventory.csv",
+      "engineering/evidence/phase-00/baseline-startup.md",
+      "engineering/evidence/phase-03/api-parity.csv",
+      "engineering/evidence/phase-05/operational-ui-coverage.csv"
+    ]
+  },
+  {
+    "id": "OPS-03",
+    "requirement": "Supplier CRUD and performance",
+    "phases": [
+      "00",
+      "03",
+      "05"
+    ],
+    "status": "IN_PROGRESS",
+    "implementation_refs": [
+      "app.py:34-100",
+      "models.py:66-110",
+      "database_schema.sql:11-25",
+      "templates/index.html:137-168",
+      "backend/app/operations.py",
+      "frontend/src/pages/ResourcePage.tsx"
+    ],
+    "api_routes": [],
+    "ui_routes": [],
+    "test_ids": [
+      "tests/gates/phase00/test_baseline_audit.py",
+      "tests/gates/phase03/test_operations.py",
+      "tests/gates/phase05/test_coverage.py"
+    ],
+    "evidence_refs": [
+      "engineering/evidence/phase-00/baseline-audit.md",
+      "engineering/evidence/phase-00/parity-inventory.csv",
+      "engineering/evidence/phase-00/baseline-startup.md",
+      "engineering/evidence/phase-03/api-parity.csv",
+      "engineering/evidence/phase-05/operational-ui-coverage.csv"
+    ]
+  },
+  {
+    "id": "OPS-04",
+    "requirement": "Stock by warehouse, movement, adjustments and integrity",
+    "phases": [
+      "00",
+      "02",
+      "03",
+      "05"
+    ],
+    "status": "IN_PROGRESS",
+    "implementation_refs": [
+      "app.py:207-227",
+      "models.py:187-210",
+      "database_schema.sql:58-71",
+      "backend/db/stock.py",
+      "backend/app/operations.py",
+      "frontend/src/pages/ResourcePage.tsx"
+    ],
+    "api_routes": [],
+    "ui_routes": [],
+    "test_ids": [
+      "tests/gates/phase00/test_baseline_audit.py",
+      "tests/gates/phase02/test_postgres.py",
+      "tests/gates/phase03/test_operations.py",
+      "tests/gates/phase05/test_coverage.py"
+    ],
+    "evidence_refs": [
+      "engineering/evidence/phase-00/baseline-audit.md",
+      "engineering/evidence/phase-00/parity-inventory.csv",
+      "engineering/evidence/phase-00/baseline-startup.md",
+      "engineering/evidence/phase-02/schema-reconciliation.md",
+      "engineering/evidence/phase-03/api-parity.csv",
+      "engineering/evidence/phase-05/operational-ui-coverage.csv"
+    ]
+  },
+  {
+    "id": "OPS-05",
+    "requirement": "Purchase/sales orders and order items",
+    "phases": [
+      "00",
+      "03",
+      "05"
+    ],
+    "status": "IN_PROGRESS",
+    "implementation_refs": [
+      "app.py:287-332",
+      "models.py:274-329",
+      "database_schema.sql:105-133",
+      "templates/index.html:244-272",
+      "backend/app/operations.py",
+      "frontend/src/pages/ResourcePage.tsx"
+    ],
+    "api_routes": [],
+    "ui_routes": [],
+    "test_ids": [
+      "tests/gates/phase00/test_baseline_audit.py",
+      "tests/gates/phase03/test_operations.py",
+      "tests/gates/phase05/test_coverage.py"
+    ],
+    "evidence_refs": [
+      "engineering/evidence/phase-00/baseline-audit.md",
+      "engineering/evidence/phase-00/parity-inventory.csv",
+      "engineering/evidence/phase-00/baseline-startup.md",
+      "engineering/evidence/phase-03/api-parity.csv",
+      "engineering/evidence/phase-05/operational-ui-coverage.csv"
+    ]
+  },
+  {
+    "id": "OPS-06",
+    "requirement": "Shipments, shipment items and operational analytics",
+    "phases": [
+      "00",
+      "03",
+      "05"
+    ],
+    "status": "IN_PROGRESS",
+    "implementation_refs": [
+      "app.py:228-285",
+      "models.py:212-271",
+      "database_schema.sql:72-104",
+      "templates/index.html:214-242",
+      "backend/app/operations.py",
+      "frontend/src/pages/ResourcePage.tsx"
+    ],
+    "api_routes": [],
+    "ui_routes": [],
+    "test_ids": [
+      "tests/gates/phase00/test_baseline_audit.py",
+      "tests/gates/phase03/test_operations.py",
+      "tests/gates/phase05/test_coverage.py"
+    ],
+    "evidence_refs": [
+      "engineering/evidence/phase-00/baseline-audit.md",
+      "engineering/evidence/phase-00/parity-inventory.csv",
+      "engineering/evidence/phase-00/baseline-startup.md",
+      "engineering/evidence/phase-03/api-parity.csv",
+      "engineering/evidence/phase-05/operational-ui-coverage.csv"
+    ]
+  },
+  {
+    "id": "ENG-01",
+    "requirement": "Baseline preservation and reproducible engineering foundation",
+    "phases": [
+      "00",
+      "01"
+    ],
+    "status": "IN_PROGRESS",
+    "implementation_refs": [
+      "engineering/evidence/phase-00/baseline-audit.md",
+      "engineering/evidence/phase-00/baseline-startup.md",
+      "backend/app/main.py",
+      "frontend/src/App.tsx",
+      "DEVELOPMENT.md"
+    ],
+    "api_routes": [],
+    "ui_routes": [],
+    "test_ids": [
+      "tests/gates/phase00/test_baseline_audit.py",
+      "tests/gates/phase01/test_foundation.py"
+    ],
+    "evidence_refs": [
+      "engineering/evidence/phase-00/baseline-audit.md",
+      "engineering/evidence/phase-00/parity-inventory.csv",
+      "engineering/evidence/phase-00/baseline-startup.md",
+      "engineering/evidence/phase-01/setup.md",
+      "engineering/evidence/phase-01/ci-verification.md",
+      "engineering/evidence/phase-01/architecture-decisions.md",
+      "engineering/evidence/phase-00/owner-decisions.md"
+    ]
+  },
+  {
+    "id": "ENG-02",
+    "requirement": "CI, testing, logging and quality checks",
+    "phases": [
+      "01",
+      "12"
+    ],
+    "status": "IN_PROGRESS",
+    "implementation_refs": [
+      ".github/workflows/engineering.yml",
+      "backend/requirements.lock",
+      "frontend/package-lock.json"
+    ],
+    "api_routes": [
+      "GET /api/v1/health"
+    ],
+    "ui_routes": [
+      "/"
+    ],
+    "test_ids": [
+      "tests/gates/phase01/test_foundation.py",
+      "tests/gates/phase12/test_performance_budget.py"
+    ],
+    "evidence_refs": [
+      "engineering/evidence/phase-01/setup.md",
+      "engineering/evidence/phase-01/ci-verification.md",
+      "engineering/evidence/phase-01/architecture-decisions.md",
+      "engineering/evidence/phase-12/performance-budget.md"
+    ]
+  },
+  {
+    "id": "SEC-01",
+    "requirement": "Secret handling, database security and configuration",
+    "phases": [
+      "01",
+      "02",
+      "12"
+    ],
+    "status": "IN_PROGRESS",
+    "implementation_refs": [
+      ".gitignore",
+      "backend/app/settings.py",
+      "backend/env.example",
+      "backend/migrations/versions/0002_private_schema_indexes.py",
+      "backend/db/runtime_permissions.sql",
+      "backend/migrations/versions/0005_predictive_alerts.py",
+      "scripts/security/verify_runtime_permissions.py"
+    ],
+    "api_routes": [],
+    "ui_routes": [],
+    "test_ids": [
+      "tests/gates/phase01/test_foundation.py",
+      "tests/gates/phase02/test_postgres.py",
+      "tests/gates/phase02/test_runtime_permissions.py",
+      "tests/gates/phase12/test_alerts.py"
+    ],
+    "evidence_refs": [
+      "engineering/evidence/phase-01/setup.md",
+      "engineering/evidence/phase-01/ci-verification.md",
+      "engineering/evidence/phase-01/architecture-decisions.md",
+      "engineering/evidence/phase-02/supabase-budget.md",
+      "engineering/evidence/phase-12/alert-permission-plan.md",
+      "engineering/evidence/phase-12/release-test-report.md"
+    ]
+  },
+  {
+    "id": "SEC-02",
+    "requirement": "Authentication, server authorization and audit",
+    "phases": [
+      "03",
+      "04",
+      "05",
+      "11",
+      "12"
+    ],
+    "status": "IN_PROGRESS",
+    "implementation_refs": [
+      "backend/app/auth.py",
+      "frontend/src/api/client.ts",
+      "frontend/src/auth.tsx",
+      "frontend/src/auth-context.ts",
+      "backend/app/main.py",
+      "backend/app/audit.py",
+      "backend/app/ai_actions.py",
+      "backend/app/alerts.py"
+    ],
+    "api_routes": [
+      "/api/v1/ai/capabilities",
+      "/api/v1/ai/health",
+      "/api/v1/alerts"
+    ],
+    "ui_routes": [
+      "/predictive",
+      "/research",
+      "/insights"
+    ],
+    "test_ids": [
+      "tests/gates/phase03/test_operations.py",
+      "tests/gates/phase04/test_frontend_contract.py",
+      "tests/gates/phase05/test_identity.py",
+      "tests/gates/phase11/test_ai_actions.py",
+      "frontend/e2e/ai-disabled.spec.ts",
+      "tests/gates/phase12/test_alerts.py",
+      "frontend/e2e/insights.spec.ts"
+    ],
+    "evidence_refs": [
+      "engineering/evidence/phase-03/api-security.md",
+      "engineering/evidence/phase-04/accessibility.md",
+      "engineering/evidence/phase-04/refined-review/README.md",
+      "engineering/evidence/phase-05/identity-security.md",
+      "engineering/evidence/phase-11/ai-action-contracts.md",
+      "engineering/evidence/phase-11/ai-threat-model.md",
+      "engineering/evidence/phase-12/release-test-report.md"
+    ]
+  },
+  {
+    "id": "DB-01",
+    "requirement": "Native PostgreSQL and versioned migrations",
+    "phases": [
+      "02"
+    ],
+    "status": "IN_PROGRESS",
+    "implementation_refs": [
+      "backend/migrations/versions/0001_native_inventory.py"
+    ],
+    "api_routes": [],
+    "ui_routes": [],
+    "test_ids": [
+      "tests/gates/phase02/test_postgres.py"
+    ],
+    "evidence_refs": [
+      "engineering/evidence/phase-02/schema-reconciliation.md"
+    ]
+  },
+  {
+    "id": "DB-02",
+    "requirement": "Supabase free-tier budgets, backup and restoration",
+    "phases": [
+      "02",
+      "12"
+    ],
+    "status": "IN_PROGRESS",
+    "implementation_refs": [
+      "backend/db/budget.py"
+    ],
+    "api_routes": [],
+    "ui_routes": [],
+    "test_ids": [
+      "tests/gates/phase02/test_postgres.py",
+      "tests/gates/phase12/test_performance_budget.py"
+    ],
+    "evidence_refs": [
+      "engineering/evidence/phase-02/restore-drill.md",
+      "engineering/evidence/phase-12/performance-budget.md"
+    ]
+  },
+  {
+    "id": "API-01",
+    "requirement": "Versioned FastAPI REST and generated client",
+    "phases": [
+      "03",
+      "04"
+    ],
+    "status": "IN_PROGRESS",
+    "implementation_refs": [
+      "backend/app/main.py",
+      "frontend/src/api/client.ts",
+      "frontend/src/api/generated.ts",
+      "backend/app/analytics.py"
+    ],
+    "api_routes": [],
+    "ui_routes": [],
+    "test_ids": [
+      "tests/gates/phase03/test_contract.py",
+      "tests/gates/phase04/test_frontend_contract.py"
+    ],
+    "evidence_refs": [
+      "engineering/evidence/phase-03/openapi.json",
+      "engineering/evidence/phase-04/accessibility.md",
+      "engineering/evidence/phase-04/refined-review/README.md"
+    ]
+  },
+  {
+    "id": "UI-01",
+    "requirement": "React design system, accessibility, responsive themes",
+    "phases": [
+      "04",
+      "05",
+      "12"
+    ],
+    "status": "IN_PROGRESS",
+    "implementation_refs": [
+      "frontend/src/Shell.tsx",
+      "frontend/src/pages/ResourcePage.tsx",
+      "frontend/src/theme.tsx",
+      "frontend/src/icons.tsx",
+      "frontend/src/App.css"
+    ],
+    "api_routes": [],
+    "ui_routes": [],
+    "test_ids": [
+      "tests/gates/phase04/test_frontend_contract.py",
+      "tests/gates/phase05/test_coverage.py",
+      "tests/gates/phase04/test_demo_fixture.py",
+      "tests/gates/phase12/test_visual_evidence.py"
+    ],
+    "evidence_refs": [
+      "engineering/evidence/phase-04/design-system.md",
+      "engineering/evidence/phase-05/browser-review.md",
+      "engineering/evidence/phase-04/refined-review/README.md",
+      "engineering/evidence/phase-12/accessibility-report.md"
+    ]
+  },
+  {
+    "id": "UI-02",
+    "requirement": "Complete dynamic UI with real workflows",
+    "phases": [
+      "04",
+      "05",
+      "09",
+      "12"
+    ],
+    "status": "IN_PROGRESS",
+    "implementation_refs": [
+      "frontend/src/Shell.tsx",
+      "frontend/src/pages/ResourcePage.tsx",
+      "frontend/src/pages/Dashboard.tsx",
+      "frontend/src/pages/operation-config.ts",
+      "scripts/validation/phase04_demo.py",
+      "backend/app/predictive.py",
+      "frontend/src/pages/Predictive.tsx",
+      "frontend/src/pages/Predictive.css"
+    ],
+    "api_routes": [
+      "/api/v1/predictive"
+    ],
+    "ui_routes": [
+      "/predictive"
+    ],
+    "test_ids": [
+      "tests/gates/phase04/test_frontend_contract.py",
+      "tests/gates/phase05/test_coverage.py",
+      "tests/gates/phase04/test_demo_fixture.py",
+      "tests/gates/phase09/test_predictive.py",
+      "frontend/e2e/predictive.spec.ts",
+      "tests/gates/phase12/test_visual_evidence.py"
+    ],
+    "evidence_refs": [
+      "engineering/evidence/phase-04/design-system.md",
+      "engineering/evidence/phase-05/browser-review.md",
+      "engineering/evidence/phase-04/refined-review/README.md",
+      "engineering/evidence/phase-09/predictive-ui-coverage.csv",
+      "engineering/evidence/phase-09/predictive-visual-review.md",
+      "engineering/evidence/phase-09/predictive-manifest.json",
+      "engineering/evidence/phase-12/visual-review.md"
+    ]
+  },
+  {
+    "id": "DATA-01",
+    "requirement": "Validated idempotent CSV/Excel import and export",
+    "phases": [
+      "06"
+    ],
+    "status": "IN_PROGRESS",
+    "implementation_refs": [
+      "scripts/data/phase06.py",
+      "backend/app/datasets.py",
+      "frontend/src/pages/Datasets.tsx"
+    ],
+    "api_routes": [
+      "GET /api/v1/datasets/{source}/export.csv"
+    ],
+    "ui_routes": [
+      "/datasets"
+    ],
+    "test_ids": [
+      "tests/gates/phase06/test_data_pipeline.py::test_csv_import_valid_duplicate_invalid_and_idempotent",
+      "tests/gates/phase06/test_data_pipeline.py::test_excel_import_and_missing_value_preview",
+      "frontend/e2e/datasets.spec.ts"
+    ],
+    "evidence_refs": [
+      "engineering/evidence/phase-06/data-validation.md",
+      "engineering/evidence/phase-06/dataset-manifest.json",
+      "engineering/evidence/phase-06/frontend-review.md"
+    ]
+  },
+  {
+    "id": "DATA-02",
+    "requirement": "Dataset provenance, preprocessing and EDA",
+    "phases": [
+      "06"
+    ],
+    "status": "IN_PROGRESS",
+    "implementation_refs": [
+      "scripts/data/phase06.py",
+      "backend/app/datasets.py",
+      "frontend/src/pages/Datasets.tsx"
+    ],
+    "api_routes": [
+      "GET /api/v1/datasets"
+    ],
+    "ui_routes": [
+      "/datasets"
+    ],
+    "test_ids": [
+      "tests/gates/phase06/test_data_pipeline.py::test_actual_source_integrity_and_isolated_outputs",
+      "tests/gates/phase06/test_data_pipeline.py::test_checksum_mutation_rejected",
+      "frontend/e2e/datasets.spec.ts"
+    ],
+    "evidence_refs": [
+      "engineering/evidence/phase-06/dataset-manifest.json",
+      "engineering/evidence/phase-06/data-validation.md",
+      "engineering/evidence/phase-06/frontend-review.md"
+    ]
+  },
+  {
+    "id": "DATA-03",
+    "requirement": "Leakage-safe features and chronological splits",
+    "phases": [
+      "06"
+    ],
+    "status": "IN_PROGRESS",
+    "implementation_refs": [
+      "scripts/data/phase06.py"
+    ],
+    "api_routes": [],
+    "ui_routes": [
+      "/datasets"
+    ],
+    "test_ids": [
+      "tests/gates/phase06/test_data_pipeline.py::test_shifted_features_do_not_see_future_or_censored_sales",
+      "tests/gates/phase06/test_data_pipeline.py::test_chronological_partition_and_synthetic_seed",
+      "tests/gates/phase06/test_data_pipeline.py::test_actual_source_integrity_and_isolated_outputs"
+    ],
+    "evidence_refs": [
+      "engineering/evidence/phase-06/feature-spec.md",
+      "engineering/evidence/phase-06/dataset-manifest.json"
+    ]
+  },
+  {
+    "id": "ML-01",
+    "requirement": "Statistical and ML forecasting, daily/weekly/monthly supported horizons",
+    "phases": [
+      "07",
+      "09"
+    ],
+    "status": "IN_PROGRESS",
+    "implementation_refs": [
+      "scripts/ml/phase07.py",
+      "backend/app/predictive.py",
+      "frontend/src/pages/Predictive.tsx",
+      "frontend/src/pages/Predictive.css"
+    ],
+    "api_routes": [
+      "/api/v1/predictive"
+    ],
+    "ui_routes": [
+      "/predictive"
+    ],
+    "test_ids": [
+      "tests/gates/phase07/test_forecasting.py",
+      "tests/gates/phase09/test_predictive.py",
+      "frontend/e2e/predictive.spec.ts"
+    ],
+    "evidence_refs": [
+      "engineering/evidence/phase-07/experiment-manifest.json",
+      "engineering/evidence/phase-07/forecast-results.csv",
+      "engineering/evidence/phase-07/model-selection.md",
+      "engineering/evidence/phase-09/predictive-ui-coverage.csv",
+      "engineering/evidence/phase-09/predictive-visual-review.md",
+      "engineering/evidence/phase-09/predictive-manifest.json"
+    ]
+  },
+  {
+    "id": "ML-02",
+    "requirement": "Fair model comparison, backtesting and selection",
+    "phases": [
+      "07",
+      "09"
+    ],
+    "status": "IN_PROGRESS",
+    "implementation_refs": [
+      "scripts/ml/phase07.py",
+      "backend/app/predictive.py",
+      "frontend/src/pages/Predictive.tsx",
+      "frontend/src/pages/Predictive.css"
+    ],
+    "api_routes": [
+      "/api/v1/predictive"
+    ],
+    "ui_routes": [
+      "/predictive"
+    ],
+    "test_ids": [
+      "tests/gates/phase07/test_forecasting.py",
+      "tests/gates/phase09/test_predictive.py",
+      "frontend/e2e/predictive.spec.ts"
+    ],
+    "evidence_refs": [
+      "engineering/evidence/phase-07/experiment-manifest.json",
+      "engineering/evidence/phase-07/forecast-results.csv",
+      "engineering/evidence/phase-07/model-selection.md",
+      "engineering/evidence/phase-09/predictive-ui-coverage.csv",
+      "engineering/evidence/phase-09/predictive-visual-review.md",
+      "engineering/evidence/phase-09/predictive-manifest.json"
+    ]
+  },
+  {
+    "id": "ML-03",
+    "requirement": "Forecast persistence, monitoring, model metadata",
+    "phases": [
+      "07",
+      "09"
+    ],
+    "status": "IN_PROGRESS",
+    "implementation_refs": [
+      "scripts/ml/phase07.py",
+      "scripts/ml/registry.py",
+      "backend/app/predictive.py",
+      "frontend/src/pages/Predictive.tsx",
+      "frontend/src/pages/Predictive.css"
+    ],
+    "api_routes": [
+      "/api/v1/predictive"
+    ],
+    "ui_routes": [
+      "/predictive"
+    ],
+    "test_ids": [
+      "tests/gates/phase07/test_forecasting.py",
+      "tests/gates/phase09/test_predictive.py",
+      "frontend/e2e/predictive.spec.ts"
+    ],
+    "evidence_refs": [
+      "engineering/evidence/phase-07/experiment-manifest.json",
+      "engineering/evidence/phase-07/forecast-results.csv",
+      "engineering/evidence/phase-07/model-selection.md",
+      "engineering/evidence/phase-09/predictive-ui-coverage.csv",
+      "engineering/evidence/phase-09/predictive-visual-review.md",
+      "engineering/evidence/phase-09/predictive-manifest.json"
+    ]
+  },
+  {
+    "id": "ML-04",
+    "requirement": "Uncertainty estimates and honest fallback",
+    "phases": [
+      "07",
+      "09"
+    ],
+    "status": "IN_PROGRESS",
+    "implementation_refs": [
+      "scripts/ml/phase07.py",
+      "backend/app/predictive.py",
+      "frontend/src/pages/Predictive.tsx",
+      "frontend/src/pages/Predictive.css"
+    ],
+    "api_routes": [
+      "/api/v1/predictive"
+    ],
+    "ui_routes": [
+      "/predictive"
+    ],
+    "test_ids": [
+      "tests/gates/phase07/test_forecasting.py",
+      "tests/gates/phase09/test_predictive.py",
+      "frontend/e2e/predictive.spec.ts"
+    ],
+    "evidence_refs": [
+      "engineering/evidence/phase-07/experiment-manifest.json",
+      "engineering/evidence/phase-07/forecast-results.csv",
+      "engineering/evidence/phase-07/model-selection.md",
+      "engineering/evidence/phase-09/predictive-ui-coverage.csv",
+      "engineering/evidence/phase-09/predictive-visual-review.md",
+      "engineering/evidence/phase-09/predictive-manifest.json"
+    ]
+  },
+  {
+    "id": "INT-01",
+    "requirement": "Stockout risk and inventory projection",
+    "phases": [
+      "08",
+      "09"
+    ],
+    "status": "IN_PROGRESS",
+    "implementation_refs": [
+      "scripts/intelligence/phase08.py",
+      "scripts/intelligence/experiment.py",
+      "backend/app/predictive.py",
+      "frontend/src/pages/Predictive.tsx",
+      "frontend/src/pages/Predictive.css"
+    ],
+    "api_routes": [
+      "/api/v1/predictive"
+    ],
+    "ui_routes": [
+      "/predictive"
+    ],
+    "test_ids": [
+      "tests/gates/phase08/test_decisions.py",
+      "tests/gates/phase09/test_predictive.py",
+      "frontend/e2e/predictive.spec.ts"
+    ],
+    "evidence_refs": [
+      "engineering/evidence/phase-08/decision-formulas.md",
+      "engineering/evidence/phase-08/decision-fixtures.md",
+      "engineering/evidence/phase-08/risk-policy.md",
+      "engineering/evidence/phase-08/decision-sample.csv",
+      "engineering/evidence/phase-09/predictive-ui-coverage.csv",
+      "engineering/evidence/phase-09/predictive-visual-review.md",
+      "engineering/evidence/phase-09/predictive-manifest.json"
+    ]
+  },
+  {
+    "id": "INT-02",
+    "requirement": "Dynamic reorder point, quantity and timing",
+    "phases": [
+      "08",
+      "09"
+    ],
+    "status": "IN_PROGRESS",
+    "implementation_refs": [
+      "scripts/intelligence/phase08.py",
+      "scripts/intelligence/experiment.py",
+      "backend/app/predictive.py",
+      "frontend/src/pages/Predictive.tsx",
+      "frontend/src/pages/Predictive.css"
+    ],
+    "api_routes": [
+      "/api/v1/predictive"
+    ],
+    "ui_routes": [
+      "/predictive"
+    ],
+    "test_ids": [
+      "tests/gates/phase08/test_decisions.py",
+      "tests/gates/phase09/test_predictive.py",
+      "frontend/e2e/predictive.spec.ts"
+    ],
+    "evidence_refs": [
+      "engineering/evidence/phase-08/decision-formulas.md",
+      "engineering/evidence/phase-08/decision-fixtures.md",
+      "engineering/evidence/phase-08/risk-policy.md",
+      "engineering/evidence/phase-08/decision-sample.csv",
+      "engineering/evidence/phase-09/predictive-ui-coverage.csv",
+      "engineering/evidence/phase-09/predictive-visual-review.md",
+      "engineering/evidence/phase-09/predictive-manifest.json"
+    ]
+  },
+  {
+    "id": "INT-03",
+    "requirement": "Safety stock and inventory position",
+    "phases": [
+      "08",
+      "09"
+    ],
+    "status": "IN_PROGRESS",
+    "implementation_refs": [
+      "scripts/intelligence/phase08.py",
+      "scripts/intelligence/experiment.py",
+      "backend/app/predictive.py",
+      "frontend/src/pages/Predictive.tsx",
+      "frontend/src/pages/Predictive.css"
+    ],
+    "api_routes": [
+      "/api/v1/predictive"
+    ],
+    "ui_routes": [
+      "/predictive"
+    ],
+    "test_ids": [
+      "tests/gates/phase08/test_decisions.py",
+      "tests/gates/phase09/test_predictive.py",
+      "frontend/e2e/predictive.spec.ts"
+    ],
+    "evidence_refs": [
+      "engineering/evidence/phase-08/decision-formulas.md",
+      "engineering/evidence/phase-08/decision-fixtures.md",
+      "engineering/evidence/phase-08/risk-policy.md",
+      "engineering/evidence/phase-08/decision-sample.csv",
+      "engineering/evidence/phase-09/predictive-ui-coverage.csv",
+      "engineering/evidence/phase-09/predictive-visual-review.md",
+      "engineering/evidence/phase-09/predictive-manifest.json"
+    ]
+  },
+  {
+    "id": "INT-04",
+    "requirement": "Supplier lead time and reliability",
+    "phases": [
+      "08",
+      "09",
+      "12"
+    ],
+    "status": "IN_PROGRESS",
+    "implementation_refs": [
+      "scripts/intelligence/phase08.py",
+      "scripts/intelligence/experiment.py",
+      "backend/app/predictive.py",
+      "frontend/src/pages/Predictive.tsx",
+      "frontend/src/pages/Predictive.css",
+      "backend/app/operational_insights.py",
+      "frontend/src/pages/OperationalInsights.tsx"
+    ],
+    "api_routes": [
+      "/api/v1/predictive",
+      "/api/v1/insights/supplier-reliability"
+    ],
+    "ui_routes": [
+      "/predictive",
+      "/insights"
+    ],
+    "test_ids": [
+      "tests/gates/phase08/test_decisions.py",
+      "tests/gates/phase09/test_predictive.py",
+      "frontend/e2e/predictive.spec.ts",
+      "tests/gates/phase12/test_operational_insights.py",
+      "frontend/e2e/insights.spec.ts"
+    ],
+    "evidence_refs": [
+      "engineering/evidence/phase-08/decision-formulas.md",
+      "engineering/evidence/phase-08/decision-fixtures.md",
+      "engineering/evidence/phase-08/risk-policy.md",
+      "engineering/evidence/phase-08/decision-sample.csv",
+      "engineering/evidence/phase-09/predictive-ui-coverage.csv",
+      "engineering/evidence/phase-09/predictive-visual-review.md",
+      "engineering/evidence/phase-09/predictive-manifest.json",
+      "engineering/evidence/phase-12/release-test-report.md"
+    ]
+  },
+  {
+    "id": "INT-05",
+    "requirement": "ABC and demand-pattern grouping",
+    "phases": [
+      "08",
+      "09",
+      "12"
+    ],
+    "status": "IN_PROGRESS",
+    "implementation_refs": [
+      "scripts/intelligence/phase08.py",
+      "scripts/intelligence/experiment.py",
+      "backend/app/predictive.py",
+      "frontend/src/pages/Predictive.tsx",
+      "frontend/src/pages/Predictive.css",
+      "backend/app/operational_insights.py",
+      "frontend/src/pages/OperationalInsights.tsx"
+    ],
+    "api_routes": [
+      "/api/v1/predictive",
+      "/api/v1/insights/abc"
+    ],
+    "ui_routes": [
+      "/predictive",
+      "/insights"
+    ],
+    "test_ids": [
+      "tests/gates/phase08/test_decisions.py",
+      "tests/gates/phase09/test_predictive.py",
+      "frontend/e2e/predictive.spec.ts",
+      "tests/gates/phase12/test_operational_insights.py",
+      "frontend/e2e/insights.spec.ts"
+    ],
+    "evidence_refs": [
+      "engineering/evidence/phase-08/decision-formulas.md",
+      "engineering/evidence/phase-08/decision-fixtures.md",
+      "engineering/evidence/phase-08/risk-policy.md",
+      "engineering/evidence/phase-08/decision-sample.csv",
+      "engineering/evidence/phase-09/predictive-ui-coverage.csv",
+      "engineering/evidence/phase-09/predictive-visual-review.md",
+      "engineering/evidence/phase-09/predictive-manifest.json",
+      "engineering/evidence/phase-12/release-test-report.md"
+    ]
+  },
+  {
+    "id": "INT-06",
+    "requirement": "Reason factors and actionable recommendations",
+    "phases": [
+      "08",
+      "09"
+    ],
+    "status": "IN_PROGRESS",
+    "implementation_refs": [
+      "scripts/intelligence/phase08.py",
+      "scripts/intelligence/experiment.py",
+      "backend/app/predictive.py",
+      "frontend/src/pages/Predictive.tsx",
+      "frontend/src/pages/Predictive.css"
+    ],
+    "api_routes": [
+      "/api/v1/predictive"
+    ],
+    "ui_routes": [
+      "/predictive"
+    ],
+    "test_ids": [
+      "tests/gates/phase08/test_decisions.py",
+      "tests/gates/phase09/test_predictive.py",
+      "frontend/e2e/predictive.spec.ts"
+    ],
+    "evidence_refs": [
+      "engineering/evidence/phase-08/decision-formulas.md",
+      "engineering/evidence/phase-08/decision-fixtures.md",
+      "engineering/evidence/phase-08/risk-policy.md",
+      "engineering/evidence/phase-08/decision-sample.csv",
+      "engineering/evidence/phase-09/predictive-ui-coverage.csv",
+      "engineering/evidence/phase-09/predictive-visual-review.md",
+      "engineering/evidence/phase-09/predictive-manifest.json"
+    ]
+  },
+  {
+    "id": "INT-07",
+    "requirement": "Predictive alerts and lifecycle",
+    "phases": [
+      "08",
+      "09",
+      "12"
+    ],
+    "status": "IN_PROGRESS",
+    "implementation_refs": [
+      "scripts/intelligence/phase08.py",
+      "scripts/intelligence/experiment.py",
+      "backend/app/predictive.py",
+      "frontend/src/pages/Predictive.tsx",
+      "frontend/src/pages/Predictive.css",
+      "backend/migrations/versions/0005_predictive_alerts.py",
+      "backend/app/alerts.py",
+      "frontend/src/pages/OperationalInsights.tsx"
+    ],
+    "api_routes": [
+      "/api/v1/predictive",
+      "/api/v1/alerts",
+      "/api/v1/alerts/evaluate",
+      "/api/v1/alerts/{alert_id}/acknowledge",
+      "/api/v1/alerts/{alert_id}/resolve"
+    ],
+    "ui_routes": [
+      "/predictive",
+      "/insights"
+    ],
+    "test_ids": [
+      "tests/gates/phase08/test_decisions.py",
+      "tests/gates/phase09/test_predictive.py",
+      "frontend/e2e/predictive.spec.ts",
+      "tests/gates/phase12/test_alerts.py",
+      "frontend/e2e/insights.spec.ts",
+      "tests/gates/phase02/test_runtime_permissions.py"
+    ],
+    "evidence_refs": [
+      "engineering/evidence/phase-08/decision-formulas.md",
+      "engineering/evidence/phase-08/decision-fixtures.md",
+      "engineering/evidence/phase-08/risk-policy.md",
+      "engineering/evidence/phase-08/decision-sample.csv",
+      "engineering/evidence/phase-09/predictive-ui-coverage.csv",
+      "engineering/evidence/phase-09/predictive-visual-review.md",
+      "engineering/evidence/phase-09/predictive-manifest.json",
+      "engineering/evidence/phase-12/release-test-report.md",
+      "engineering/evidence/phase-12/alert-permission-plan.md"
+    ]
+  },
+  {
+    "id": "RES-01",
+    "requirement": "Fixed vs forecast-assisted historical simulation",
+    "phases": [
+      "10"
+    ],
+    "status": "COMPLETED",
+    "implementation_refs": [
+      "scripts/research/phase10.py",
+      "backend/app/research.py",
+      "frontend/src/pages/Research.tsx",
+      "frontend/src/pages/Research.css"
+    ],
+    "api_routes": [
+      "/api/v1/research"
+    ],
+    "ui_routes": [
+      "/research"
+    ],
+    "test_ids": [
+      "tests/gates/phase10/test_research.py",
+      "frontend/e2e/research.spec.ts"
+    ],
+    "evidence_refs": [
+      "engineering/evidence/phase-10/simulation-manifest.json",
+      "engineering/evidence/phase-10/policy-results.csv",
+      "engineering/evidence/phase-10/source-evaluations.json",
+      "engineering/evidence/phase-10/research-limitations.md"
+    ]
+  },
+  {
+    "id": "RES-02",
+    "requirement": "Reproducible research and results",
+    "phases": [
+      "10",
+      "13"
+    ],
+    "status": "IN_PROGRESS",
+    "implementation_refs": [
+      "scripts/research/phase10.py",
+      "backend/app/research.py",
+      "frontend/src/pages/Research.tsx",
+      "frontend/src/pages/Research.css",
+      "scripts/research/validation_diagnostics.py"
+    ],
+    "api_routes": [
+      "/api/v1/research"
+    ],
+    "ui_routes": [
+      "/research"
+    ],
+    "test_ids": [
+      "tests/gates/phase10/test_research.py",
+      "frontend/e2e/research.spec.ts",
+      "tests/gates/phase10/test_validation_diagnostics.py",
+      "tests/gates/phase13/test_release_readiness.py"
+    ],
+    "evidence_refs": [
+      "engineering/evidence/phase-10/simulation-manifest.json",
+      "engineering/evidence/phase-10/policy-results.csv",
+      "engineering/evidence/phase-10/source-evaluations.json",
+      "engineering/evidence/phase-10/research-limitations.md",
+      "engineering/evidence/phase-10/validation-diagnostics.json",
+      "engineering/evidence/phase-10/validation-by-pattern.csv",
+      "engineering/evidence/phase-10/validation-diagnostic-review.md",
+      "engineering/evidence/phase-13/academic-changes.md"
+    ]
+  },
+  {
+    "id": "REP-01",
+    "requirement": "Operational, predictive and research reports",
+    "phases": [
+      "09",
+      "10"
+    ],
+    "status": "IN_PROGRESS",
+    "implementation_refs": [
+      "backend/app/predictive.py",
+      "frontend/src/pages/Predictive.tsx",
+      "frontend/src/pages/Predictive.css",
+      "scripts/research/phase10.py",
+      "backend/app/research.py",
+      "frontend/src/pages/Research.tsx",
+      "frontend/src/pages/Research.css"
+    ],
+    "api_routes": [
+      "/api/v1/predictive",
+      "/api/v1/research"
+    ],
+    "ui_routes": [
+      "/predictive",
+      "/research"
+    ],
+    "test_ids": [
+      "tests/gates/phase09/test_predictive.py",
+      "frontend/e2e/predictive.spec.ts",
+      "tests/gates/phase10/test_research.py",
+      "frontend/e2e/research.spec.ts"
+    ],
+    "evidence_refs": [
+      "engineering/evidence/phase-09/predictive-ui-coverage.csv",
+      "engineering/evidence/phase-09/predictive-visual-review.md",
+      "engineering/evidence/phase-09/predictive-manifest.json",
+      "engineering/evidence/phase-10/simulation-manifest.json",
+      "engineering/evidence/phase-10/policy-results.csv",
+      "engineering/evidence/phase-10/source-evaluations.json",
+      "engineering/evidence/phase-10/research-limitations.md"
+    ]
+  },
+  {
+    "id": "AI-01",
+    "requirement": "Provider-independent contextual AI action slots",
+    "phases": [
+      "11"
+    ],
+    "status": "COMPLETED",
+    "implementation_refs": [
+      "backend/app/ai_actions.py",
+      "backend/app/main.py"
+    ],
+    "api_routes": [
+      "/api/v1/ai/capabilities",
+      "/api/v1/ai/health"
+    ],
+    "ui_routes": [
+      "/predictive",
+      "/research"
+    ],
+    "test_ids": [
+      "tests/gates/phase11/test_ai_actions.py",
+      "frontend/e2e/ai-disabled.spec.ts"
+    ],
+    "evidence_refs": [
+      "engineering/evidence/phase-11/ai-action-contracts.md",
+      "engineering/evidence/phase-11/ai-threat-model.md"
+    ]
+  },
+  {
+    "id": "AI-02",
+    "requirement": "AI validation, permissions and approvals",
+    "phases": [
+      "11"
+    ],
+    "status": "IN_PROGRESS",
+    "implementation_refs": [
+      "backend/app/ai_actions.py",
+      "backend/app/main.py"
+    ],
+    "api_routes": [
+      "/api/v1/ai/capabilities",
+      "/api/v1/ai/health"
+    ],
+    "ui_routes": [
+      "/predictive",
+      "/research"
+    ],
+    "test_ids": [
+      "tests/gates/phase11/test_ai_actions.py",
+      "frontend/e2e/ai-disabled.spec.ts"
+    ],
+    "evidence_refs": [
+      "engineering/evidence/phase-11/ai-action-contracts.md",
+      "engineering/evidence/phase-11/ai-threat-model.md"
+    ]
+  },
+  {
+    "id": "DEP-01",
+    "requirement": "Secure deployment and smoke tests",
+    "phases": [
+      "13"
+    ],
+    "status": "IN_PROGRESS",
+    "implementation_refs": ["scripts/validation/phase13_smoke.py"],
+    "api_routes": [],
+    "ui_routes": [],
+    "test_ids": ["tests/gates/phase13/test_release_readiness.py"],
+    "evidence_refs": ["engineering/evidence/phase-13/deployment-runbook.md", "engineering/evidence/phase-13/production-smoke.md"]
+  },
+  {
+    "id": "DOC-01",
+    "requirement": "Final documentation and academic alignment",
+    "phases": [
+      "13"
+    ],
+    "status": "IN_PROGRESS",
+    "implementation_refs": ["docs/ACADEMIC_REPORT.md", "docs/RESEARCH_REPORT.md"],
+    "api_routes": [],
+    "ui_routes": [],
+    "test_ids": ["tests/gates/phase13/test_release_readiness.py"],
+    "evidence_refs": ["engineering/evidence/phase-13/final-traceability.csv", "engineering/evidence/phase-13/academic-changes.md"]
+  },
+  {
+    "id": "UI-03",
+    "requirement": "Server-side pagination, sorting and filtering for operational record lists",
+    "phases": [
+      "05",
+      "12"
+    ],
+    "status": "IN_PROGRESS",
+    "implementation_refs": [
+      "backend/app/listing.py",
+      "backend/app/operations.py",
+      "frontend/src/pages/ResourcePage.tsx"
+    ],
+    "api_routes": [
+      "GET /api/v1/products",
+      "GET /api/v1/vendors",
+      "GET /api/v1/warehouses",
+      "GET /api/v1/orders",
+      "GET /api/v1/shipments"
+    ],
+    "ui_routes": [
+      "/products",
+      "/vendors",
+      "/warehouses",
+      "/orders",
+      "/shipments"
+    ],
+    "test_ids": [
+      "tests/gates/phase03/test_operations.py::test_server_listing_bounds_search_sort_and_filter",
+      "frontend/e2e/operations.spec.ts",
+      "tests/gates/phase05/test_coverage.py::test_all_operational_lists_expose_bounded_server_controls",
+      "tests/gates/phase12/test_final_operations.py"
+    ],
+    "evidence_refs": [
+      "engineering/evidence/phase-05/browser-review.md",
+      "engineering/evidence/phase-12/release-test-report.md"
+    ]
+  },
+  {
+    "id": "UI-04",
+    "requirement": "Usable mobile data tables with accessible row actions and key fields",
+    "phases": [
+      "05",
+      "12"
+    ],
+    "status": "IN_PROGRESS",
+    "implementation_refs": [
+      "frontend/src/pages/ResourcePage.tsx",
+      "frontend/src/App.css"
+    ],
+    "api_routes": [],
+    "ui_routes": [
+      "/products",
+      "/vendors",
+      "/warehouses",
+      "/orders",
+      "/shipments"
+    ],
+    "test_ids": [
+      "frontend/e2e/operations.spec.ts",
+      "tests/gates/phase05/test_coverage.py::test_review_screenshots_cover_desktop_and_mobile",
+      "tests/gates/phase12/test_visual_evidence.py"
+    ],
+    "evidence_refs": [
+      "engineering/evidence/phase-05/products-mobile.png",
+      "engineering/evidence/phase-05/browser-review.md",
+      "engineering/evidence/phase-12/visual-review.md"
+    ]
+  },
+  {
+    "id": "OPS-07",
+    "requirement": "Correct sales-order trade-partner semantics without treating customers as suppliers",
+    "phases": [
+      "05",
+      "12"
+    ],
+    "status": "IN_PROGRESS",
+    "implementation_refs": [
+      "backend/migrations/versions/0003_order_counterparties.py",
+      "backend/app/schemas.py",
+      "backend/app/operations.py",
+      "frontend/src/pages/OperationForm.tsx"
+    ],
+    "api_routes": [
+      "GET /api/v1/orders",
+      "GET /api/v1/orders/{order_id}",
+      "POST /api/v1/orders"
+    ],
+    "ui_routes": [
+      "/orders"
+    ],
+    "test_ids": [
+      "tests/gates/phase03/test_operations.py::test_sale_order_requires_customer_not_supplier",
+      "tests/gates/phase05/test_order_counterparty.py",
+      "frontend/e2e/operations.spec.ts",
+      "tests/gates/phase12/test_final_operations.py"
+    ],
+    "evidence_refs": [
+      "engineering/evidence/phase-05/browser-review.md",
+      "engineering/decisions/ADR-007.md",
+      "engineering/evidence/phase-05/supabase-counterparty.md",
+      "engineering/evidence/phase-12/release-test-report.md"
+    ]
+  },
+  {
+    "id": "UI-05",
+    "requirement": "Comprehensive accessibility verification including screen reader, keyboard, contrast and responsive checks",
+    "phases": [
+      "12"
+    ],
+    "status": "IN_PROGRESS",
+    "implementation_refs": [
+      "frontend/e2e/accessibility.spec.ts",
+      "scripts/validation/phase12_accessibility.py",
+      "frontend/src/auth.tsx"
+    ],
+    "api_routes": [],
+    "ui_routes": [],
+    "test_ids": [
+      "tests/gates/phase12/test_visual_evidence.py"
+    ],
+    "evidence_refs": [
+      "engineering/evidence/phase-12/accessibility-report.md"
+    ]
+  },
+  {
+    "id": "UI-06",
+    "requirement": "Consistent visual integration of predictive and research workspaces with the approved G04 design system",
+    "phases": [
+      "09",
+      "10",
+      "12"
+    ],
+    "status": "IN_PROGRESS",
+    "implementation_refs": [
+      "backend/app/predictive.py",
+      "frontend/src/pages/Predictive.tsx",
+      "frontend/src/pages/Predictive.css",
+      "scripts/research/phase10.py",
+      "backend/app/research.py",
+      "frontend/src/pages/Research.tsx",
+      "frontend/src/pages/Research.css",
+      "frontend/src/pages/OperationalInsights.tsx",
+      "frontend/e2e/final-visual.spec.ts",
+      "scripts/validation/phase12_final_visual.py"
+    ],
+    "api_routes": [
+      "/api/v1/predictive",
+      "/api/v1/research"
+    ],
+    "ui_routes": [
+      "/predictive",
+      "/research",
+      "/insights"
+    ],
+    "test_ids": [
+      "tests/gates/phase09/test_predictive.py",
+      "frontend/e2e/predictive.spec.ts",
+      "tests/gates/phase10/test_research.py",
+      "frontend/e2e/research.spec.ts",
+      "frontend/e2e/insights.spec.ts",
+      "tests/gates/phase12/test_visual_evidence.py"
+    ],
+    "evidence_refs": [
+      "engineering/evidence/phase-09/predictive-ui-coverage.csv",
+      "engineering/evidence/phase-09/predictive-visual-review.md",
+      "engineering/evidence/phase-09/predictive-manifest.json",
+      "engineering/evidence/phase-10/simulation-manifest.json",
+      "engineering/evidence/phase-10/policy-results.csv",
+      "engineering/evidence/phase-10/source-evaluations.json",
+      "engineering/evidence/phase-10/research-limitations.md",
+      "engineering/evidence/phase-12/visual-review.md"
+    ]
+  }
+]

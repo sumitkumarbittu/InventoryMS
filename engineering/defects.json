@@ -1,0 +1,100 @@
+[
+  {
+    "id": "LEGACY-DATA-01",
+    "gate": "02",
+    "status": "closed",
+    "release_blocking": true,
+    "description": "Legacy Render database availability and recoverable row counts are unknown; source-to-target reconciliation cannot be claimed.",
+    "evidence": "engineering/evidence/phase-02/schema-reconciliation.md",
+    "disposition": "Recovery deferred by owner; fresh initialization only. Legacy contents and recoverability remain unverified.",
+    "resolution_evidence": "engineering/decisions/ADR-003.md"
+  },
+  {
+    "id": "CUTOVER-01",
+    "gate": "03",
+    "status": "closed",
+    "release_blocking": true,
+    "description": "Legacy Flask remained runnable in the active development application; the local FastAPI cutover had not been verified.",
+    "evidence": "engineering/evidence/phase-03/api-security.md",
+    "disposition": "Local development cutover verified; external production cutover remains mandatory at G13.",
+    "resolution_evidence": "engineering/evidence/phase-03/api-security.md"
+  },
+  {
+    "id": "IDENTITY-01",
+    "gate": "05",
+    "status": "closed",
+    "release_blocking": true,
+    "description": "Shared bearer tokens do not provide individual identity or preemptive role-aware UI controls.",
+    "evidence": "engineering/evidence/phase-05/browser-review.md",
+    "disposition": "Production rejects shared tokens. Database-backed individual credentials enforce role, expiry and revocation; audited writes identify the authenticated user. Reader UI hides write controls.",
+    "resolution_evidence": "engineering/evidence/phase-05/identity-security.md"
+  },
+  {
+    "id": "RESEARCH-COVERAGE-01",
+    "gate": "10",
+    "status": "closed",
+    "release_blocking": true,
+    "description": "G07 model selection covers only M5. G10 must report source-specific, representative evaluation or justified exclusions for FreshRetailNet stockout-aware demand, DataCo delivery analytics, and UCI transactional validation without joining unrelated supply chains.",
+    "evidence": "engineering/requirements/G09-followups.md",
+    "disposition": "Independent chronological M5, FreshRetailNet, DataCo and UCI evaluations now report observed outcomes, limitations and source-specific denominators. The M5 policy replay uses synthetic stock and supplier assumptions without joining unrelated supply chains.",
+    "resolution_evidence": "engineering/evidence/phase-10/research-limitations.md"
+  },
+  {
+    "id": "SUPPLIER-RELIABILITY-01",
+    "gate": "12",
+    "status": "closed",
+    "release_blocking": true,
+    "description": "Predictive supplier view has only synthetic lead times and no observed delivery-based reliability analysis. Use actual expected and actual delivery records where available; show unavailable when observations are insufficient.",
+    "evidence": "engineering/requirements/G09-followups.md",
+    "disposition": "Observed delivered inbound shipments drive reliability metrics; insufficient/missing observations show unavailable. Real PostgreSQL and Chromium tests pass. Sandbox has no eligible rows, so no live rate is claimed.",
+    "resolution_evidence": "engineering/evidence/phase-12/release-test-report.md"
+  },
+  {
+    "id": "ABC-CLASSIFICATION-01",
+    "gate": "12",
+    "status": "closed",
+    "release_blocking": true,
+    "description": "M5 item sample lacks a comparable observed unit value, so its ABC class is unavailable. Add classification from valid operational product usage value or sales revenue, with source and period documented.",
+    "evidence": "engineering/requirements/G09-followups.md",
+    "disposition": "Owner-approved annual consumption cost and labelled revenue proxy classify only within known, comparable currencies. Unknown/mixed values remain unavailable. Regression tests and corrected legacy monetary analytics pass.",
+    "resolution_evidence": "engineering/evidence/phase-12/release-test-report.md"
+  },
+  {
+    "id": "PREDICTIVE-ALERTS-01",
+    "gate": "12",
+    "status": "closed",
+    "release_blocking": true,
+    "description": "G08 alert lifecycle is isolated SQLite research code. Application predictive alerts need durable storage, individual-user acknowledgement and resolution, authorization checks and audit evidence.",
+    "evidence": "engineering/requirements/G09-followups.md",
+    "disposition": "Persistent private alert episodes support individually attributable evaluation, acknowledgement and resolution with runtime authorization, version checks and audit records; local PostgreSQL and browser tests pass.",
+    "resolution_evidence": "engineering/evidence/phase-12/release-test-report.md"
+  },
+  {
+    "id": "CREDENTIAL-01",
+    "gate": "13",
+    "status": "open",
+    "release_blocking": true,
+    "description": "The InventoryMS Sandbox administrator URL reached chat tool output twice. The owner authorized and completed password rotation; the new login worked and old login failed. Final G13 security review, direct-endpoint and runtime connectivity checks, and production credential verification remain mandatory before release.",
+    "evidence": "engineering/evidence/phase-05/credential-rotation.md"
+  },
+  {
+    "id": "G12-CLOUD-PERF-01",
+    "gate": "12",
+    "status": "closed",
+    "release_blocking": true,
+    "description": "Earlier direct-host read and search p95 exceeded 500 ms, and API write latency was unmeasured. Owner-authorized read-only transaction optimization and exact-ID-cleaned Sandbox session-pooler run measured all three API targets below their approved limits.",
+    "evidence": "engineering/evidence/phase-12/performance-budget.md",
+    "disposition": "The 100-sample read, search and write series passed; ten individual users completed 1,000 sustained mixed requests with zero unexpected errors. Fixture cleanup returned guarded table counts to baseline.",
+    "resolution_evidence": "engineering/evidence/phase-12/benchmark-results.json"
+  },
+  {
+    "id": "G12-VOICEOVER-01",
+    "gate": "12",
+    "status": "closed",
+    "release_blocking": true,
+    "description": "Native macOS VoiceOver announcements and complete keyboard traversal across final workflows require owner-operated manual verification; automated Axe and accessibility-tree checks cannot establish screen-reader acceptance.",
+    "evidence": "engineering/evidence/phase-12/accessibility-report.md",
+    "disposition": "Owner reported the native VoiceOver checklist passed in this Codex chat on 2026-12-06. Retained browser tests cover keyboard, focus, contrast, forms and responsive states; the manual result is explicitly distinguished from automated scans.",
+    "resolution_evidence": "engineering/evidence/phase-12/accessibility-report.md"
+  }
+]

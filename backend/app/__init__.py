@@ -1,0 +1,1 @@
+"""InventoryMS API foundation."""
