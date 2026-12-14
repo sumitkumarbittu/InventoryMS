@@ -242,9 +242,7 @@ tbody tr:hover { background: var(--surface-soft); }
 
 .context-help { pointer-events: none; position: fixed; z-index: 10000; padding: .65rem .8rem; border-radius: .55rem;
   background: #142b39; color: #f5fbff; border: 1px solid #42616b; font-size: .82rem;
-  line-height: 1.45; box-shadow: 0 .4rem 1.25rem #0003; animation: help-appear .14s ease-out; }
-@keyframes help-appear { from { opacity: 0; } to { opacity: 1; } }
-@media (prefers-reduced-motion: reduce) { .context-help { animation: none; } }
+  line-height: 1.45; box-shadow: 0 .4rem 1.25rem #0003; }
 
 .training-sources { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr)); gap: 1rem; }
 .training-sources h3 { margin: .35rem 0; }

@@ -32,7 +32,7 @@ export function ManagerDecisions({ mode }: { mode: 'forecast' | 'review' }) {
   return <>
     <div className="page-heading"><div><h1>{isForecast ? 'Demand Forecasts' : 'Reorder Recommendations'}</h1>
       <p className="muted">{isForecast ? 'See an example of expected demand over four weeks.' : 'Review a stock shortage before deciding whether to reorder.'}</p></div>
-      <Link to="/training" className="button button-outline" aria-label="How this works">? <span>How it works</span></Link></div>
+      <Link to="/training" className="button button-outline" aria-label="How it works">? <span>How it works</span></Link></div>
     {isForecast ? <section className="panel manager-card" aria-label="Demand forecast">
       {forecast.isPending && <p role="status">Loading forecasts…</p>}
       {forecast.isError && <p role="alert">Could not load forecasts. <button onClick={() => void forecast.refetch()}>Retry</button></p>}

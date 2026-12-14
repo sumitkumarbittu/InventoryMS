@@ -57,7 +57,7 @@ export function OperationalInsights({ mode = 'all' }: { mode?: 'alerts' | 'insig
   return <>
     <div className="page-heading"><div><h1>{alertsOnly ? 'Stockout Alerts' : 'Supplier & ABC Insights'}</h1>
       <p className="muted">{alertsOnly ? 'Review stock locations with a risk of running out.' : 'See which suppliers deliver on time and which products carry the most value.'}</p></div>
-      <Link to="/training" className="button button-outline" aria-label="How this works">? How it works</Link></div>
+      <Link to="/training" className="button button-outline" aria-label="How it works">? How it works</Link></div>
     {!alertsOnly && <div className="manager-insights">
     <section className="panel" aria-labelledby="supplier-heading"><div className="panel-heading"><div>
       <p className="eyebrow">Last 12 months</p><h2 id="supplier-heading">Supplier reliability</h2></div></div>

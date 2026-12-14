@@ -110,7 +110,7 @@ const definitions: Record<string, string> = {
   'review stockout alerts': 'Opens the list of locations that may run out of stock.',
   'review reorder suggestions': 'Opens the manager review for active shortages.',
   'explore demand': 'Opens the four-week historical demand examples.',
-  'how this works': 'Opens the training guide with data sources, rules, and model results.',
+  'how it works': 'Opens the training guide with data sources, rules, and model results.',
   'research sources and detailed results': 'Opens links to the original research summaries and model checks.',
   'all models and exact results': 'Shows all ten forecast methods and their average validation errors.',
 
